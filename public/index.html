@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hádaj cenu</title>
+  <meta name="description" content="Hádaj cenu skutočných inzerátov z eBay – autá, hodinky a čokoľvek iné.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <button class="logo" id="homeBtn" type="button">Hádaj<span>cenu</span></button>
+    <div class="scorebox" id="scorebox" hidden>
+      <span id="roundLabel">Kolo 1/5</span>
+      <strong id="totalScore">0 b</strong>
+    </div>
+  </header>
+
+  <!-- Úvodná obrazovka -->
+  <main id="screenHome" class="screen">
+    <section class="hero">
+      <h1>Koľko to <em>naozaj</em> stojí?</h1>
+      <p>Skutočné inzeráty z eBay. Pozri si fotky a parametre, posuň posúvač a tipni cenu. Čím bližšie, tým viac bodov.</p>
+    </section>
+
+    <h2 class="step">1. Vyber kategóriu</h2>
+    <div class="choices" id="categoryChoices">
+      <button type="button" class="choice" data-category="auta">
+        <span class="choice-icon">🚗</span><span class="choice-name">Autá</span><span class="choice-sub">od Octavie po Ferrari</span>
+      </button>
+      <button type="button" class="choice" data-category="hodinky">
+        <span class="choice-icon">⌚</span><span class="choice-name">Hodinky</span><span class="choice-sub">od Casia po Rolex</span>
+      </button>
+      <button type="button" class="choice" data-category="cokolvek">
+        <span class="choice-icon">🎲</span><span class="choice-name">Čokoľvek</span><span class="choice-sub">náhodná vec z eBay</span>
+      </button>
+    </div>
+
+    <h2 class="step">2. Vyber úroveň</h2>
+    <div class="choices tiers" id="tierChoices">
+      <button type="button" class="choice" data-tier="lacne"><span class="choice-name">Lacné</span><span class="choice-sub" data-range="lacne"></span></button>
+      <button type="button" class="choice" data-tier="stredne"><span class="choice-name">Stredné</span><span class="choice-sub" data-range="stredne"></span></button>
+      <button type="button" class="choice" data-tier="drahe"><span class="choice-name">Drahé</span><span class="choice-sub" data-range="drahe"></span></button>
+    </div>
+
+    <button type="button" class="btn primary big" id="startBtn" disabled>Hrať 5 kôl</button>
+    <p class="best" id="bestScore"></p>
+  </main>
+
+  <!-- Hra -->
+  <main id="screenGame" class="screen" hidden>
+    <div class="loading" id="loading"><div class="spinner"></div><p>Hľadám inzerát na eBay…</p></div>
+    <div class="error" id="error" hidden></div>
+
+    <article class="listing" id="listing" hidden>
+      <div class="gallery">
+        <div class="main-img">
+          <img id="mainImg" alt="">
+          <button type="button" class="nav prev" id="prevImg" aria-label="Predchádzajúca fotka">‹</button>
+          <button type="button" class="nav next" id="nextImg" aria-label="Ďalšia fotka">›</button>
+          <span class="counter" id="imgCounter"></span>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+
+      <div class="details">
+        <h2 id="title"></h2>
+        <div class="tags" id="tags"></div>
+        <dl class="aspects" id="aspects"></dl>
+        <p class="desc" id="desc"></p>
+
+        <div class="guess" id="guessPanel">
+          <label for="slider">Tvoj tip</label>
+          <div class="guess-value"><input id="guessInput" type="text" inputmode="numeric" aria-label="Tip v eurách"><span>€</span></div>
+          <input id="slider" type="range" min="0" max="1000" value="500">
+          <div class="slider-ends"><span id="sliderMin"></span><span id="sliderMax"></span></div>
+          <button type="button" class="btn primary big" id="guessBtn">Tipnúť</button>
+        </div>
+
+        <div class="result" id="resultPanel" hidden>
+          <div class="result-row"><span>Tvoj tip</span><strong id="resGuess"></strong></div>
+          <div class="result-row actual"><span>Skutočná cena</span><strong id="resActual"></strong></div>
+          <p class="verdict" id="resVerdict"></p>
+          <div class="points" id="resPoints"></div>
+          <a id="resLink" target="_blank" rel="noopener">Pozrieť inzerát na eBay ↗</a>
+          <button type="button" class="btn primary big" id="nextBtn">Ďalej</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Koniec hry -->
+  <main id="screenEnd" class="screen" hidden>
+    <section class="end">
+      <p class="end-label">Konečné skóre</p>
+      <p class="end-score" id="endScore"></p>
+      <p id="endMsg"></p>
+      <ol class="end-list" id="endList"></ol>
+      <div class="end-actions">
+        <button type="button" class="btn primary big" id="againBtn">Hrať znova</button>
+        <button type="button" class="btn" id="menuBtn">Zmeniť kategóriu</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Školský projekt · dáta cez oficiálne <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>

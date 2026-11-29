@@ -1,0 +1,10 @@
+{
+  "name": "hadaj-cenu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hra na hádanie cien skutočných inzerátov z eBay",
+  "scripts": {
+    "dev": "netlify dev"
+  }
+}
