@@ -45,6 +45,16 @@ const state = {
   guess: 0,
 };
 
+function renderDots() {
+  const dots = $("roundDots");
+  dots.replaceChildren();
+  for (let i = 1; i <= ROUNDS; i++) {
+    const d = document.createElement("i");
+    d.className = i < state.round ? "done" : i === state.round ? "now" : "";
+    dots.append(d);
+  }
+}
+
 // --- Prepínanie obrazoviek ---
 function show(screen) {
   for (const s of ["screenHome", "screenGame", "screenEnd"]) $(s).hidden = s !== screen;
@@ -144,6 +154,7 @@ function startGame() {
 async function loadRound() {
   state.round++;
   $("roundLabel").textContent = `Kolo ${state.round}/${ROUNDS}`;
+  renderDots();
   $("totalScore").textContent = `${state.total} b`;
   $("listing").hidden = true;
   $("error").hidden = true;
@@ -279,6 +290,21 @@ function scoreFor(guess, actual) {
   return Math.max(0, Math.round(1000 * (1 - err / Math.log(3))));
 }
 
+// Číselná os: kde bol tvoj tip a kde skutočná cena (rovnaká logaritmická škála ako posúvač)
+function showTrack(guess, actual) {
+  const g = priceToSlider(guess) / 10;
+  const a = priceToSlider(actual) / 10;
+  $("pinGuess").style.left = g + "%";
+  $("pinActual").style.left = a + "%";
+  $("trackGap").style.left = Math.min(g, a) + "%";
+  $("trackGap").style.width = Math.abs(g - a) + "%";
+  $("pinGuessLabel").textContent = "tvoj tip " + fmt(guess, state.currency);
+  // aby sa popisky neprekrývali, tip dáme nad os a cenu pod ňu, ak sú blízko
+  const shift = (x) => (x < 12 ? "-10%" : x > 88 ? "-90%" : "-50%");
+  $("pinGuess").style.transform = `translateX(${shift(g)})`;
+  $("pinActual").style.transform = `translateX(${shift(a)})`;
+}
+
 function submitGuess() {
   if (!$("resultPanel").hidden || !state.item) return;
   const { price, url, title } = state.item;
@@ -290,7 +316,7 @@ function submitGuess() {
 
   $("guessPanel").hidden = true;
   $("resultPanel").hidden = false;
-  $("resGuess").textContent = fmt(guess, state.currency);
+  showTrack(guess, price);
   $("resActual").textContent = fmt(price, state.currency);
   $("resVerdict").textContent = Math.abs(diff) < 2
     ? "Presne! 🎯"
@@ -323,11 +349,15 @@ function endGame() {
   list.replaceChildren();
   for (const h of state.history) {
     const li = document.createElement("li");
-    li.textContent = `${h.title} – ${h.points} b`;
+    const left = document.createElement("div");
+    left.textContent = h.title;
     const small = document.createElement("div");
     small.className = "muted";
     small.textContent = `tip ${fmt(h.guess, h.currency)} · skutočne ${fmt(h.price, h.currency)}`;
-    li.append(small);
+    left.append(small);
+    const pts = document.createElement("b");
+    pts.textContent = `${h.points} b`;
+    li.append(left, pts);
     list.append(li);
   }
   show("screenEnd");

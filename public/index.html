@@ -4,49 +4,56 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hádaj cenu</title>
-  <meta name="description" content="Hádaj cenu skutočných inzerátov z eBay – autá, hodinky a čokoľvek iné.">
+  <meta name="description" content="Pozri si skutočný inzerát a tipni cenu. Autá, hodinky a všeličo iné.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="top">
     <button class="logo" id="homeBtn" type="button">Hádaj<span>cenu</span></button>
     <div class="scorebox" id="scorebox" hidden>
-      <span id="roundLabel">Kolo 1/5</span>
+      <div class="dots" id="roundDots" aria-hidden="true"></div>
+      <span class="sr" id="roundLabel" hidden></span>
       <strong id="totalScore">0 b</strong>
     </div>
   </header>
 
-  <!-- Úvodná obrazovka -->
+  <!-- Úvod -->
   <main id="screenHome" class="screen">
     <section class="hero">
-      <h1>Koľko to <em>naozaj</em> stojí?</h1>
-      <p>Autá, hodinky a všeličo iné. Pozri si fotky a parametre, posuň posúvač a tipni cenu. Čím bližšie, tým viac bodov.</p>
+      <div>
+        <h1>Koľko to stojí?</h1>
+        <p>Pozri si fotky a parametre skutočného inzerátu a tipni cenu. Čím bližšie, tým viac bodov.</p>
+      </div>
+      <div class="price-tag-art" aria-hidden="true"><span class="tag-price">? ? ? €</span></div>
     </section>
 
-    <h2 class="step">1. Vyber kategóriu</h2>
-    <div class="choices" id="categoryChoices">
-      <button type="button" class="choice" data-category="auta">
-        <span class="choice-icon">🚗</span><span class="choice-name">Autá</span><span class="choice-sub">skutočné inzeráty z USA</span>
+    <h2 class="group-title">Čo budeš hádať?</h2>
+    <div class="tiles" id="categoryChoices">
+      <button type="button" class="tile" data-category="auta">
+        <span class="tile-icon" aria-hidden="true">🚗</span><span class="tile-name">Autá</span><span class="tile-sub">skutočné inzeráty z USA</span>
       </button>
-      <button type="button" class="choice" data-category="hodinky">
-        <span class="choice-icon">⌚</span><span class="choice-name">Hodinky</span><span class="choice-sub">od Casia po Rolex</span>
+      <button type="button" class="tile" data-category="hodinky">
+        <span class="tile-icon" aria-hidden="true">⌚</span><span class="tile-name">Hodinky</span><span class="tile-sub">od Casia po Rolex</span>
       </button>
-      <button type="button" class="choice" data-category="cokolvek">
-        <span class="choice-icon">🎲</span><span class="choice-name">Čokoľvek</span><span class="choice-sub">náhodná vec z eBay</span>
+      <button type="button" class="tile" data-category="cokolvek">
+        <span class="tile-icon" aria-hidden="true">🎲</span><span class="tile-name">Čokoľvek</span><span class="tile-sub">náhodná vec z eBay</span>
       </button>
     </div>
 
-    <h2 class="step">2. Vyber úroveň</h2>
-    <div class="choices tiers" id="tierChoices">
-      <button type="button" class="choice" data-tier="lacne"><span class="choice-name">Lacné</span><span class="choice-sub" data-range="lacne"></span></button>
-      <button type="button" class="choice" data-tier="stredne"><span class="choice-name">Stredné</span><span class="choice-sub" data-range="stredne"></span></button>
-      <button type="button" class="choice" data-tier="drahe"><span class="choice-name">Drahé</span><span class="choice-sub" data-range="drahe"></span></button>
+    <h2 class="group-title" style="margin-top:28px">Aká drahá?</h2>
+    <div class="segmented" id="tierChoices">
+      <button type="button" class="seg" data-tier="lacne"><b>Lacné</b><small data-range="lacne"></small></button>
+      <button type="button" class="seg" data-tier="stredne"><b>Stredné</b><small data-range="stredne"></small></button>
+      <button type="button" class="seg" data-tier="drahe"><b>Drahé</b><small data-range="drahe"></small></button>
     </div>
 
-    <button type="button" class="btn primary big" id="startBtn" disabled>Hrať 5 kôl</button>
-    <p class="best" id="bestScore"></p>
+    <div class="start-row">
+      <button type="button" class="btn primary big" id="startBtn" disabled>Hrať 5 kôl</button>
+      <p class="best" id="bestScore"></p>
+    </div>
   </main>
 
   <!-- Hra -->
@@ -72,20 +79,26 @@
         <p class="desc" id="desc"></p>
 
         <div class="guess" id="guessPanel">
-          <label for="slider">Tvoj tip</label>
+          <label class="guess-label" for="guessInput">Tvoj tip</label>
           <div class="guess-value"><input id="guessInput" type="text" inputmode="numeric" aria-label="Tvoj tip"><span id="guessCurrency">€</span></div>
-          <input id="slider" type="range" min="0" max="1000" value="500">
+          <input id="slider" type="range" min="0" max="1000" value="500" aria-label="Posúvač ceny">
           <div class="slider-ends"><span id="sliderMin"></span><span id="sliderMax"></span></div>
-          <button type="button" class="btn primary big" id="guessBtn">Tipnúť</button>
+          <button type="button" class="btn primary big" id="guessBtn">Tipnúť cenu</button>
         </div>
 
         <div class="result" id="resultPanel" hidden>
-          <div class="result-row"><span>Tvoj tip</span><strong id="resGuess"></strong></div>
-          <div class="result-row actual"><span>Skutočná cena</span><strong id="resActual"></strong></div>
+          <div class="reveal-label">Skutočná cena</div>
+          <div class="big-number" id="resActual"></div>
           <p class="verdict" id="resVerdict"></p>
-          <div class="points" id="resPoints"></div>
+          <div class="track" aria-hidden="true">
+            <div class="track-line"></div>
+            <div class="track-gap" id="trackGap"></div>
+            <div class="pin guess-pin" id="pinGuess"><span id="pinGuessLabel">tvoj tip</span></div>
+            <div class="pin actual-pin" id="pinActual"><span>cena</span></div>
+          </div>
+          <div class="points-row"><span>Body za kolo</span><span class="points" id="resPoints"></span></div>
           <a id="resLink" target="_blank" rel="noopener">Pozrieť pôvodný inzerát ↗</a>
-          <button type="button" class="btn primary big" id="nextBtn">Ďalej</button>
+          <button type="button" class="btn primary big" id="nextBtn">Ďalší inzerát</button>
         </div>
       </div>
     </article>
@@ -95,8 +108,8 @@
   <main id="screenEnd" class="screen" hidden>
     <section class="end">
       <p class="end-label">Konečné skóre</p>
-      <p class="end-score" id="endScore"></p>
-      <p id="endMsg"></p>
+      <div class="price-tag"><p class="end-score tag-price" id="endScore"></p></div>
+      <p class="end-msg" id="endMsg"></p>
       <ol class="end-list" id="endList"></ol>
       <div class="end-actions">
         <button type="button" class="btn primary big" id="againBtn">Hrať znova</button>
