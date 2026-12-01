@@ -22,7 +22,7 @@
   <main id="screenHome" class="screen">
     <section class="hero">
       <h1>Koľko to <em>naozaj</em> stojí?</h1>
-      <p>Skutočné inzeráty z eBay. Pozri si fotky a parametre, posuň posúvač a tipni cenu. Čím bližšie, tým viac bodov.</p>
+      <p>Autá, hodinky a všeličo iné. Pozri si fotky a parametre, posuň posúvač a tipni cenu. Čím bližšie, tým viac bodov.</p>
     </section>
 
     <h2 class="step">1. Vyber kategóriu</h2>
@@ -51,7 +51,7 @@
 
   <!-- Hra -->
   <main id="screenGame" class="screen" hidden>
-    <div class="loading" id="loading"><div class="spinner"></div><p>Hľadám inzerát na eBay…</p></div>
+    <div class="loading" id="loading"><div class="spinner"></div><p id="loadingText">Načítavam…</p></div>
     <div class="error" id="error" hidden></div>
 
     <article class="listing" id="listing" hidden>
@@ -105,7 +105,7 @@
     </section>
   </main>
 
-  <footer>Školský projekt · dáta cez oficiálne <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
+  <footer id="footerSource">Školský projekt · dáta cez oficiálne <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
   <script src="app.js"></script>
 </body>
 </html>

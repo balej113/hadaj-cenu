@@ -7,6 +7,11 @@ Webová hra, v ktorej hádaš ceny **skutočných inzerátov z eBay**. Každé k
 - 5 kôl, max. 1000 bodov za kolo, rekordy pre každú kategóriu
 - Inzeráty sa neopakujú (hra si pamätá, čo si už videl)
 
+## Dva zdroje dát
+
+1. **eBay (hlavný)** – skutočné živé inzeráty, keď sú v Netlify nastavené eBay kľúče.
+2. **Záložný režim** – ak eBay kľúče chýbajú alebo eBay neodpovedá, hra sa automaticky prepne na vlastnú databázu (`public/data.json`, ~110 modelov áut, hodiniek a vecí s približnými trhovými cenami a parametrami). Fotky každého modelu sa načítajú naživo z Wikipédie (REST API, voľné licencie).
+
 ## Ako to funguje
 
 ```

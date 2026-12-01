@@ -36,6 +36,7 @@ const state = {
   total: 0,
   history: [],
   pool: [],        // ID inzerátov čakajúcich na zobrazenie
+  source: null,    // "ebay" alebo "local" (zistí sa pri prvom kole)
   item: null,
   imgIndex: 0,
   range: [0, 0],
@@ -84,6 +85,96 @@ async function api(params) {
   return data;
 }
 
+// --- Záložný režim: vlastná databáza + fotky z Wikipédie ---
+// Používa sa, keď eBay ešte nie je nastavený (chýbajú kľúče) alebo neodpovedá.
+let localData = null;
+async function loadLocalData() {
+  if (!localData) {
+    const res = await fetch("data.json");
+    if (!res.ok) throw new Error("Nepodarilo sa načítať databázu.");
+    localData = await res.json();
+  }
+  return localData;
+}
+
+const WIKI = "https://en.wikipedia.org/api/rest_v1/page/";
+const BAD_IMAGE = /logo|emblem|badge|map|diagram|signature|chart|icon|flag/i;
+
+async function wikiImages(titles) {
+  for (const title of titles) {
+    const slug = encodeURIComponent(title.replace(/ /g, "_"));
+    const get = (path) => fetch(WIKI + path + slug).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [summary, media] = await Promise.all([get("summary/"), get("media-list/")]);
+    const images = [];
+    const names = new Set();
+    const add = (src) => {
+      if (!src) return;
+      if (src.startsWith("//")) src = "https:" + src;
+      const name = decodeURIComponent(src.split("/").pop()).replace(/^\d+px-/, "");
+      if (names.has(name) || !/\.jpe?g$/i.test(name) || BAD_IMAGE.test(name)) return;
+      names.add(name);
+      images.push(src);
+    };
+    const orig = summary?.originalimage;
+    add(orig && orig.width <= 2500 ? orig.source : summary?.thumbnail?.source);
+    for (const m of media?.items || []) {
+      if (m.type !== "image" || !m.srcset?.length) continue;
+      add(m.srcset[m.srcset.length - 1].src);
+      if (images.length >= 8) break;
+    }
+    if (images.length) return { images, url: summary?.content_urls?.desktop?.page || `https://en.wikipedia.org/wiki/${slug}` };
+  }
+  return null;
+}
+
+async function loadLocalItem() {
+  const all = (await loadLocalData()).filter((x) => x.cat === state.category && x.tier === state.tier);
+  for (let attempt = 0; attempt < 5; attempt++) {
+    let fresh = all.filter((x) => !seen.has(x.id));
+    if (!fresh.length) {           // všetko videné → začneme odznova
+      all.forEach((x) => seen.delete(x.id));
+      fresh = all;
+    }
+    const entry = fresh[Math.floor(Math.random() * fresh.length)];
+    markSeen(entry.id);
+    const wiki = await wikiImages(entry.wiki);
+    if (!wiki) continue;           // bez fotky preskočíme
+    return {
+      id: entry.id,
+      title: entry.title,
+      price: entry.price,
+      currency: "EUR",
+      condition: null,
+      brand: null,
+      shortDescription: "Cena je približná trhová cena. Fotky sú ilustračné fotky tohto modelu z Wikipédie.",
+      aspects: Object.entries(entry.specs).map(([name, value]) => ({ name, value })),
+      location: null,
+      images: wiki.images,
+      url: wiki.url,
+    };
+  }
+  throw new Error("Nepodarilo sa načítať fotky z Wikipédie. Skontroluj pripojenie a skús znova.");
+}
+
+async function loadEbayItem() {
+  for (let i = 0; i < 4; i++) {
+    const id = await nextItemId();
+    markSeen(id);
+    const candidate = await api({ action: "item", id });
+    if (candidate.images.length && candidate.price > 0) return candidate;
+  }
+  throw new Error("Nepodarilo sa načítať inzerát.");
+}
+
+function setSourceUI() {
+  const local = state.source === "local";
+  $("footerSource").innerHTML = local
+    ? 'Školský projekt · ceny: vlastná databáza · fotky: <a href="https://www.wikipedia.org/" target="_blank" rel="noopener">Wikipédia</a>'
+    : 'Školský projekt · dáta cez oficiálne <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a>';
+  $("resLink").textContent = local ? "Viac o tomto modeli na Wikipédii ↗" : "Pozrieť inzerát na eBay ↗";
+  $("loadingText").textContent = local ? "Načítavam…" : "Hľadám inzerát na eBay…";
+}
+
 async function nextItemId() {
   for (let attempt = 0; attempt < 4; attempt++) {
     const id = state.pool.shift();
@@ -112,13 +203,17 @@ async function loadRound() {
 
   try {
     let item = null;
-    for (let i = 0; i < 4 && !item; i++) {
-      const id = await nextItemId();
-      markSeen(id);
-      const candidate = await api({ action: "item", id });
-      if (candidate.images.length && candidate.price > 0) item = candidate;
+    if (state.source !== "local") {
+      try {
+        item = await loadEbayItem();
+        state.source = "ebay";
+      } catch (e) {
+        if (state.source === "ebay") throw e; // eBay už fungoval, je to len dočasná chyba
+        state.source = "local";              // eBay nie je nastavený → záložný režim
+      }
+      setSourceUI();
     }
-    if (!item) throw new Error("Nepodarilo sa načítať inzerát.");
+    if (state.source === "local") item = await loadLocalItem();
     state.item = item;
     renderItem();
   } catch (e) {
