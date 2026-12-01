@@ -76,7 +76,16 @@ export default async (req) => {
   try {
     const action = url.searchParams.get("action");
     let body;
-    if (action === "search") body = await search(url.searchParams.get("tier"));
+    if (action === "debug") {
+      // Diagnostika: ukáže len NÁZVY premenných, nikdy nie hodnoty
+      const names = Object.keys(process.env).filter((k) => /auto|ebay|key/i.test(k));
+      body = {
+        AUTODEV_API_KEY_nastaveny: Boolean(process.env.AUTODEV_API_KEY),
+        dlzka_kluca: (process.env.AUTODEV_API_KEY || "").length,
+        podobne_premenne: names,
+        context: process.env.CONTEXT || null,
+      };
+    } else if (action === "search") body = await search(url.searchParams.get("tier"));
     else if (action === "photos") body = await photos(url.searchParams.get("vin"));
     else throw fail("Neznáma akcia.", 400);
     return Response.json(body, { headers: { "Cache-Control": "no-store" } });
