@@ -7,15 +7,15 @@ Webová hra, v ktorej hádaš ceny **skutočných inzerátov z eBay**. Každé k
 - 5 kôl, max. 1000 bodov za kolo, rekordy pre každú kategóriu
 - Inzeráty sa neopakujú (hra si pamätá, čo si už videl)
 
-## Dva zdroje dát
+## Zdroje dát (len skutočné inzeráty)
 
-1. **eBay (hlavný)** – skutočné živé inzeráty, keď sú v Netlify nastavené eBay kľúče.
-2. **Záložný režim** – ak eBay kľúče chýbajú alebo eBay neodpovedá, hra sa automaticky prepne na vlastnú databázu (`public/data.json`, ~110 modelov áut, hodiniek a vecí s približnými trhovými cenami a parametrami). Fotky každého modelu sa načítajú naživo z Wikipédie (REST API, voľné licencie).
+- **Autá** – [auto.dev](https://www.auto.dev/) Listings API: skutočné inzeráty z USA s fotkami, cenou (USD), nájazdom, motorom, lokalitou a odkazom na inzerát. Kľúč `AUTODEV_API_KEY`, zadarmo 1 000 dopytov mesačne.
+- **Hodinky a Čokoľvek** – oficiálne eBay Browse API. Kľúče `EBAY_CLIENT_ID` a `EBAY_CLIENT_SECRET`.
 
 ## Ako to funguje
 
 ```
-Prehliadač (public/)  →  Netlify funkcia (/api/ebay)  →  eBay Browse API
+Prehliadač (public/)  →  Netlify funkcie (/api/cars, /api/ebay)  →  auto.dev / eBay
 ```
 
 - `public/` – stránka (HTML, CSS, JavaScript)
@@ -24,6 +24,10 @@ Prehliadač (public/)  →  Netlify funkcia (/api/ebay)  →  eBay Browse API
 - Body: `1000 × (1 − |ln(tip / cena)| / ln 3)` – pri trojnásobnej chybe a viac 0 bodov.
 
 ## Spustenie
+
+### 0. auto.dev kľúč (autá)
+1. Zaregistruj sa na <https://www.auto.dev/> (zadarmo, bez karty).
+2. V dashboarde vytvor API kľúč a v Netlify ho pridaj ako `AUTODEV_API_KEY`.
 
 ### 1. eBay kľúče
 1. Zaregistruj sa na <https://developer.ebay.com/> (zadarmo).

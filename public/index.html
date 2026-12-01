@@ -28,7 +28,7 @@
     <h2 class="step">1. Vyber kategóriu</h2>
     <div class="choices" id="categoryChoices">
       <button type="button" class="choice" data-category="auta">
-        <span class="choice-icon">🚗</span><span class="choice-name">Autá</span><span class="choice-sub">od Octavie po Ferrari</span>
+        <span class="choice-icon">🚗</span><span class="choice-name">Autá</span><span class="choice-sub">skutočné inzeráty z USA</span>
       </button>
       <button type="button" class="choice" data-category="hodinky">
         <span class="choice-icon">⌚</span><span class="choice-name">Hodinky</span><span class="choice-sub">od Casia po Rolex</span>
@@ -51,7 +51,7 @@
 
   <!-- Hra -->
   <main id="screenGame" class="screen" hidden>
-    <div class="loading" id="loading"><div class="spinner"></div><p id="loadingText">Načítavam…</p></div>
+    <div class="loading" id="loading"><div class="spinner"></div><p>Hľadám inzerát…</p></div>
     <div class="error" id="error" hidden></div>
 
     <article class="listing" id="listing" hidden>
@@ -73,7 +73,7 @@
 
         <div class="guess" id="guessPanel">
           <label for="slider">Tvoj tip</label>
-          <div class="guess-value"><input id="guessInput" type="text" inputmode="numeric" aria-label="Tip v eurách"><span>€</span></div>
+          <div class="guess-value"><input id="guessInput" type="text" inputmode="numeric" aria-label="Tvoj tip"><span id="guessCurrency">€</span></div>
           <input id="slider" type="range" min="0" max="1000" value="500">
           <div class="slider-ends"><span id="sliderMin"></span><span id="sliderMax"></span></div>
           <button type="button" class="btn primary big" id="guessBtn">Tipnúť</button>
@@ -84,7 +84,7 @@
           <div class="result-row actual"><span>Skutočná cena</span><strong id="resActual"></strong></div>
           <p class="verdict" id="resVerdict"></p>
           <div class="points" id="resPoints"></div>
-          <a id="resLink" target="_blank" rel="noopener">Pozrieť inzerát na eBay ↗</a>
+          <a id="resLink" target="_blank" rel="noopener">Pozrieť pôvodný inzerát ↗</a>
           <button type="button" class="btn primary big" id="nextBtn">Ďalej</button>
         </div>
       </div>
@@ -105,7 +105,7 @@
     </section>
   </main>
 
-  <footer id="footerSource">Školský projekt · dáta cez oficiálne <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
+  <footer>Školský projekt · skutočné inzeráty: autá cez <a href="https://www.auto.dev/" target="_blank" rel="noopener">auto.dev</a>, hodinky a ostatné cez <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
   <script src="app.js"></script>
 </body>
 </html>
