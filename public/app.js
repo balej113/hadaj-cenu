@@ -272,7 +272,11 @@ function renderItem() {
 // preto skúšame postupne menšie a nakoniec pôvodnú adresu.
 function photoVariants(src, sizes) {
   if (!/sdn\.cz\//.test(src) || src.includes("?")) return [src];
-  return [...sizes.map(([w, h]) => `${src}?fl=exf|res,${w},${h},1|jpg,80,,1`), src];
+  return [
+    ...sizes.map(([w, h]) => `${src}?fl=res,${w},${h},3|jpg,80,,1`),   // tvar, ktorý CDN pustil pre miniatúry
+    src,
+    ...sizes.map(([w, h]) => `${src}?fl=exf|res,${w},${h},1|jpg,80,,1`),
+  ];
 }
 
 // Pripojí k <img> postupné skúšanie adries; ak zlyhajú všetky, zavolá onFail.
