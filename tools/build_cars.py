@@ -4,6 +4,7 @@ Spustenie:  python3 -I tools/build_cars.py
 import json, sys
 from pathlib import Path
 
+KURZ = 24.34   # Kč za 1 € (kurz ČNB z 3. 11. 2026)
 root = Path(__file__).resolve().parent.parent
 raw = json.loads((root / "sauto_raw.json").read_text(encoding="utf-8"))
 
@@ -20,6 +21,11 @@ def photo(url):
         return None
     host = url[len("https://"):].split("/", 1)[0]
     return url if "." in host and len(url) > len("https://") + len(host) + 1 else None
+
+def eur(czk):
+    """Cena v Kč → eurá, zaokrúhlená na 10 € (pod 5 000 €) alebo 50 €."""
+    step = 10 if czk / KURZ < 5000 else 50
+    return int(round(czk / KURZ / step) * step)
 
 cars, skipped = [], {}
 seen = set()
@@ -42,8 +48,9 @@ for x in raw["results"]:
     cars.append({
         "id": str(x["id"]),
         "nazov": x["name"].strip(),
-        "cena": int(price),
-        "mena": "CZK",
+        "cena": eur(price),
+        "mena": "EUR",
+        "cena_czk": int(price),
         "rok": int(year),
         "km": int(km),
         "palivo": (x.get("fuel_cb") or {}).get("name"),

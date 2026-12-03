@@ -203,3 +203,5 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+.more { margin-top: 18px; }
