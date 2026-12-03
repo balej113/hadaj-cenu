@@ -85,7 +85,10 @@ function updateHome() {
 }
 
 document.querySelectorAll("[data-category]").forEach((b) =>
-  b.addEventListener("click", () => { state.category = b.dataset.category; updateHome(); }));
+  b.addEventListener("click", () => {
+    if (b.dataset.href) { window.location.href = b.dataset.href; return; }   // Reality majú vlastnú stránku
+    state.category = b.dataset.category; updateHome();
+  }));
 document.querySelectorAll("[data-tier]").forEach((b) =>
   b.addEventListener("click", () => { state.tier = b.dataset.tier; updateHome(); }));
 

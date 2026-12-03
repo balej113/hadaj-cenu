@@ -69,7 +69,7 @@ a { color: var(--blue); }
 
 .group-title { font-family: "Bricolage Grotesque", sans-serif; font-size: 22px; font-weight: 700; margin: 8px 0 14px; }
 
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
 .tile {
   position: relative; text-align: left; border: 0; border-radius: var(--r-lg); padding: 22px 22px 20px; min-height: 170px;
   display: flex; flex-direction: column; justify-content: flex-end; gap: 2px;
@@ -78,6 +78,7 @@ a { color: var(--blue); }
 .tile:hover { transform: translateY(-3px); }
 .tile[data-category=auta] { background: var(--blue); color: #fff; }
 .tile[data-category=hodinky] { background: var(--ink); color: #fff; }
+.tile[data-category=reality] { background: #0f8a4b; color: #fff; }
 .tile[data-category=cokolvek] { background: var(--tag); color: var(--ink); }
 .tile-icon { position: absolute; top: 16px; right: 20px; font-size: 46px; line-height: 1; }
 .tile-name { font-family: "Bricolage Grotesque", sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
