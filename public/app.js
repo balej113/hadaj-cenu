@@ -1,7 +1,7 @@
 // Hádaj cenu – logika hry v prehliadači
 const ROUNDS = 5;
 const TIERS = {
-  auta: { lacne: [800, 10000], stredne: [10000, 25000], drahe: [25000, 150000] }, // € (Sauto.cz, prepočet z Kč)
+  auta: { lacne: [800, 12000], stredne: [12000, 30000], drahe: [30000, 100000] }, // € (Sauto.cz, prepočet z Kč)
   hodinky: { lacne: [20, 300], stredne: [300, 3000], drahe: [3000, 150000] },
   cokolvek: { lacne: [1, 50], stredne: [50, 500], drahe: [500, 30000] },
 };
@@ -240,8 +240,7 @@ function renderItem() {
     b.type = "button";
     b.setAttribute("aria-label", `Fotka ${i + 1}`);
     const img = document.createElement("img");
-    img.referrerPolicy = "no-referrer";
-    img.src = src.replace("s-l1600.", "s-l140.");
+    loadWithFallback(img, src.replace("s-l1600.", "s-l140."), 200, 150);
     img.alt = "";
     img.loading = "lazy";
     b.append(img);
@@ -263,25 +262,37 @@ function renderItem() {
   setGuess(sliderToPrice(500));
 }
 
-// Ak sa fotka nenačíta, skúsime ju ešte s parametrami veľkosti (CDN Sauto.cz), potom ukážeme hlášku.
-$("mainImg").addEventListener("error", (e) => {
-  const img = e.target;
-  if (img.dataset.tried === "0" && /sdn\.cz\//.test(img.src) && !img.src.includes("?")) {
-    img.dataset.tried = "1";
-    img.src = img.src + "?fl=res,1024,768,3|jpg,80,,1";
-  } else {
-    img.removeAttribute("src");
-    $("imgCounter").textContent = "Fotka sa nenačítala";
-  }
-});
+// Fotky zo Sauto.cz (CDN sdn.cz) sa spoľahlivo zobrazia s parametrami veľkosti, preto skúšame viac tvarov adresy.
+function photoVariants(src, w, h) {
+  if (!/sdn\.cz\//.test(src) || src.includes("?")) return [src];
+  return [
+    `${src}?fl=exf|res,${w},${h},1|jpg,80,,1`,
+    src,
+    `${src}?fl=res,${w},${h},3|jpg,80,,1`,
+  ];
+}
+
+// Pripojí k <img> postupné skúšanie adries; ak zlyhajú všetky, zavolá onFail.
+function loadWithFallback(img, src, w, h, onFail) {
+  const variants = photoVariants(src, w, h);
+  let i = 0;
+  img.referrerPolicy = "no-referrer";
+  img.onerror = () => {
+    i++;
+    if (i < variants.length) img.src = variants[i];
+    else { img.onerror = null; onFail && onFail(); }
+  };
+  img.src = variants[0];
+}
 
 function setImage(i) {
   const imgs = state.item.images;
   state.imgIndex = (i + imgs.length) % imgs.length;
   const main = $("mainImg");
-  main.referrerPolicy = "no-referrer";       // niektoré servery blokujú obrázky podľa stránky, odkiaľ ich načítavame
-  main.dataset.tried = "0";
-  main.src = imgs[state.imgIndex];
+  loadWithFallback(main, imgs[state.imgIndex], 1280, 960, () => {
+    main.removeAttribute("src");
+    $("imgCounter").textContent = "Fotka sa nenačítala";
+  });
   $("mainImg").alt = state.item.title;
   $("imgCounter").textContent = `${state.imgIndex + 1} / ${imgs.length}`;
   [...$("thumbs").children].forEach((b, j) => b.classList.toggle("active", j === state.imgIndex));
