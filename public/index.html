@@ -33,13 +33,13 @@
     <h2 class="group-title">Čo budeš hádať?</h2>
     <div class="tiles" id="categoryChoices">
       <button type="button" class="tile" data-category="auta">
-        <span class="tile-icon" aria-hidden="true">🚗</span><span class="tile-name">Autá</span><span class="tile-sub">skutočné inzeráty z USA</span>
+        <span class="tile-icon" aria-hidden="true">🚗</span><span class="tile-name">Autá</span><span class="tile-sub">skutočné inzeráty zo Sauto.cz</span>
       </button>
-      <button type="button" class="tile" data-category="hodinky">
-        <span class="tile-icon" aria-hidden="true">⌚</span><span class="tile-name">Hodinky</span><span class="tile-sub">od Casia po Rolex</span>
+      <button type="button" class="tile locked" data-category="hodinky" disabled aria-disabled="true">
+        <span class="tile-icon" aria-hidden="true">⌚</span><span class="tile-name">Hodinky</span><span class="tile-sub">čoskoro</span>
       </button>
-      <button type="button" class="tile" data-category="cokolvek">
-        <span class="tile-icon" aria-hidden="true">🎲</span><span class="tile-name">Čokoľvek</span><span class="tile-sub">náhodná vec z eBay</span>
+      <button type="button" class="tile locked" data-category="cokolvek" disabled aria-disabled="true">
+        <span class="tile-icon" aria-hidden="true">🎲</span><span class="tile-name">Čokoľvek</span><span class="tile-sub">čoskoro</span>
       </button>
     </div>
 
@@ -118,7 +118,7 @@
     </section>
   </main>
 
-  <footer>Školský projekt · skutočné inzeráty: autá cez <a href="https://www.auto.dev/" target="_blank" rel="noopener">auto.dev</a>, hodinky a ostatné cez <a href="https://developer.ebay.com/" target="_blank" rel="noopener">eBay Browse API</a></footer>
+  <footer>Školský projekt · autá: inzeráty zo <a href="https://www.sauto.cz/" target="_blank" rel="noopener">Sauto.cz</a>, ceny v českých korunách</footer>
   <script src="app.js"></script>
 </body>
 </html>

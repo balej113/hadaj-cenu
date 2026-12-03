@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+<rect width="800" height="520" fill="#cfe3ff"/>
+<circle cx="369" cy="90" r="42" fill="#fff6c8"/>
+<rect y="400" width="800" height="120" fill="#b9c2d0"/>
+<rect x="220" y="90" width="360" height="310" fill="#e0b890"/>
+<rect x="248" y="104" width="46" height="40" fill="#ffe9a8"/>
+<rect x="332" y="104" width="46" height="40" fill="#6f89ad"/>
+<rect x="416" y="104" width="46" height="40" fill="#6f89ad"/>
+<rect x="500" y="104" width="46" height="40" fill="#ffe9a8"/>
+<rect x="248" y="166" width="46" height="40" fill="#ffe9a8"/>
+<rect x="332" y="166" width="46" height="40" fill="#6f89ad"/>
+<rect x="416" y="166" width="46" height="40" fill="#ffe9a8"/>
+<rect x="500" y="166" width="46" height="40" fill="#6f89ad"/>
+<rect x="248" y="228" width="46" height="40" fill="#6f89ad"/>
+<rect x="332" y="228" width="46" height="40" fill="#ffe9a8"/>
+<rect x="416" y="228" width="46" height="40" fill="#6f89ad"/>
+<rect x="500" y="228" width="46" height="40" fill="#6f89ad"/>
+<rect x="248" y="290" width="46" height="40" fill="#ffe9a8"/>
+<rect x="332" y="290" width="46" height="40" fill="#6f89ad"/>
+<rect x="416" y="290" width="46" height="40" fill="#6f89ad"/>
+<rect x="500" y="290" width="46" height="40" fill="#ffe9a8"/>
+<rect x="248" y="352" width="46" height="40" fill="#6f89ad"/>
+<rect x="332" y="352" width="46" height="40" fill="#6f89ad"/>
+<rect x="416" y="352" width="46" height="40" fill="#6f89ad"/>
+<rect x="500" y="352" width="46" height="40" fill="#6f89ad"/>
+<rect x="370" y="350" width="60" height="50" fill="#5b4a3a"/>
+<text x="20" y="504" font-family="sans-serif" font-size="14" fill="#10162f" opacity=".6">Ukážková ilustrácia</text>
+</svg>

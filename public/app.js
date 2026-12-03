@@ -1,7 +1,7 @@
 // Hádaj cenu – logika hry v prehliadači
 const ROUNDS = 5;
 const TIERS = {
-  auta: { lacne: [1000, 10000], stredne: [10000, 45000], drahe: [45000, 700000] }, // USD (auto.dev)
+  auta: { lacne: [20000, 250000], stredne: [250000, 600000], drahe: [600000, 3000000] }, // Kč (Sauto.cz)
   hodinky: { lacne: [20, 300], stredne: [300, 3000], drahe: [3000, 150000] },
   cokolvek: { lacne: [1, 50], stredne: [50, 500], drahe: [500, 30000] },
 };
@@ -9,8 +9,8 @@ const CATEGORY_NAMES = { auta: "Autá", hodinky: "Hodinky", cokolvek: "Čokoľve
 const TIER_NAMES = { lacne: "Lacné", stredne: "Stredné", drahe: "Drahé" };
 
 const $ = (id) => document.getElementById(id);
-const CURRENCY = { auta: "USD", hodinky: "EUR", cokolvek: "EUR" };
-const SYMBOL = { USD: "$", EUR: "€" };
+const CURRENCY = { auta: "CZK", hodinky: "EUR", cokolvek: "EUR" };
+const SYMBOL = { CZK: "Kč", USD: "$", EUR: "€" };
 const fmt = (n, cur = "EUR") => Math.round(n).toLocaleString("sk-SK") + " " + (SYMBOL[cur] || cur);
 
 // --- Bezpečná práca s localStorage (v súkromnom okne môže zlyhať) ---
@@ -97,24 +97,46 @@ async function api(path, params) {
   return data;
 }
 
-// --- Autá: skutočné inzeráty cez auto.dev ---
-async function loadCarItem() {
-  for (let attempt = 0; attempt < 4; attempt++) {
-    if (!state.pool.length) {
-      const data = await api("/api/cars", { action: "search", tier: state.tier });
-      state.range = data.range;
-      state.pool = data.listings.filter((x) => !seen.has(x.id)).sort(() => Math.random() - 0.5);
-      continue;
-    }
-    const item = state.pool.shift();
-    markSeen(item.id);
-    try {
-      const { images } = await api("/api/cars", { action: "photos", vin: item.id });
-      if (images.length) item.images = images;
-    } catch { /* necháme hlavnú fotku z inzerátu */ }
-    return item;
+// --- Autá: skutočné inzeráty zo Sauto.cz, načítané z lokálneho súboru cars.json ---
+let carsData = null;
+async function loadCars() {
+  if (!carsData) {
+    const res = await fetch("cars.json");
+    if (!res.ok) throw new Error("Nepodarilo sa načítať cars.json (" + res.status + ").");
+    carsData = await res.json();
   }
-  throw new Error("Nenašiel sa žiadny nový inzerát. Skús inú úroveň.");
+  return carsData;
+}
+
+async function loadCarItem() {
+  const [min, max] = TIERS.auta[state.tier];
+  const tierCars = (await loadCars()).filter((c) => c.cena >= min && c.cena < max);
+  if (!tierCars.length) throw new Error("V tejto úrovni nie sú žiadne autá.");
+  let fresh = tierCars.filter((c) => !seen.has(c.id));
+  if (!fresh.length) {                       // všetko už videné → začneme odznova
+    tierCars.forEach((c) => seen.delete(c.id));
+    fresh = tierCars;
+  }
+  const c = fresh[Math.floor(Math.random() * fresh.length)];
+  markSeen(c.id);
+  return {
+    id: c.id,
+    title: c.nazov,
+    price: c.cena,
+    currency: "CZK",
+    condition: null,
+    brand: null,
+    shortDescription: c.predajca ? `Predajca: ${c.predajca}` : null,
+    aspects: [
+      ["Rok výroby", c.rok],
+      ["Najazdené", `${c.km.toLocaleString("sk-SK")} km`],
+      ["Palivo", c.palivo],
+      ["Prevodovka", c.prevodovka],
+    ].filter(([, v]) => v).map(([name, value]) => ({ name, value: String(value) })),
+    location: c.lokalita,
+    images: c.fotky,
+    url: null,
+  };
 }
 
 // --- Hodinky a Čokoľvek: skutočné inzeráty cez eBay ---

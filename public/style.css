@@ -82,6 +82,9 @@ a { color: var(--blue); }
 .tile-icon { position: absolute; top: 16px; right: 20px; font-size: 46px; line-height: 1; }
 .tile-name { font-family: "Bricolage Grotesque", sans-serif; font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
 .tile-sub { font-size: 14px; opacity: .8; }
+.tile.locked { opacity: .45; cursor: not-allowed; filter: grayscale(.6); }
+.tile.locked:hover { transform: none; }
+.tile.locked .tile-icon::after { content: "🔒"; font-size: 20px; position: absolute; right: -4px; bottom: -8px; }
 .tile.selected { box-shadow: 0 0 0 4px var(--paper), 0 0 0 7px var(--ink); }
 .tile.selected::after {
   content: "✓"; position: absolute; top: 14px; left: 18px; width: 30px; height: 30px; border-radius: 50%;

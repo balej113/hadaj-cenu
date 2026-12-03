@@ -1,0 +1,152 @@
+[
+  {
+    "id": "n1",
+    "nazov": "Garsónka v centre Bratislavy",
+    "lokalita": "Bratislava – Staré Mesto",
+    "typ": "byt",
+    "izby": 1,
+    "rozloha": 28,
+    "popis": "Svetlá garsónka po rekonštrukcii v tichom vnútrobloku, pár minút pešo od Hlavného námestia. Nová kuchynská linka, plastové okná, bez balkóna.",
+    "obrazky": [
+      "obrazky/n1-1.svg",
+      "obrazky/n1-2.svg",
+      "obrazky/n1-3.svg"
+    ],
+    "cena": 125000
+  },
+  {
+    "id": "n2",
+    "nazov": "3-izbový byt na sídlisku",
+    "lokalita": "Košice – Terasa",
+    "typ": "byt",
+    "izby": 3,
+    "rozloha": 68,
+    "popis": "Zrekonštruovaný byt na piatom poschodí s loggiou a výhľadom do zelene. Zateplený panelák, výťah, parkovanie pred domom.",
+    "obrazky": [
+      "obrazky/n2-1.svg",
+      "obrazky/n2-2.svg",
+      "obrazky/n2-3.svg"
+    ],
+    "cena": 139000
+  },
+  {
+    "id": "n3",
+    "nazov": "Rodinný dom so záhradou",
+    "lokalita": "Nitra – Dražovce",
+    "typ": "dom",
+    "izby": 5,
+    "rozloha": 150,
+    "popis": "Poschodový rodinný dom z roku 2008 s garážou a záhradou 600 m². Podlahové kúrenie, krb, tichá ulica.",
+    "obrazky": [
+      "obrazky/n3-1.svg",
+      "obrazky/n3-2.svg",
+      "obrazky/n3-3.svg"
+    ],
+    "cena": 295000
+  },
+  {
+    "id": "n4",
+    "nazov": "Chata pri vodnej nádrži",
+    "lokalita": "Orava – Slanická Osada",
+    "typ": "chata",
+    "izby": 3,
+    "rozloha": 60,
+    "popis": "Murovaná chata 100 metrov od vody. Pozemok 450 m², terasa, kachľová pec. Ideálna na rekreáciu, vhodná aj na celoročné bývanie.",
+    "obrazky": [
+      "obrazky/n4-1.svg",
+      "obrazky/n4-2.svg",
+      "obrazky/n4-3.svg"
+    ],
+    "cena": 89000
+  },
+  {
+    "id": "n5",
+    "nazov": "Moderná vila s bazénom",
+    "lokalita": "Bratislava – Koliba",
+    "typ": "dom",
+    "izby": 7,
+    "rozloha": 310,
+    "popis": "Architektonická vila s vykurovaným bazénom, tromi garážovými státiami a panoramatickým výhľadom na mesto. Inteligentná domácnosť.",
+    "obrazky": [
+      "obrazky/n5-1.svg",
+      "obrazky/n5-2.svg",
+      "obrazky/n5-3.svg"
+    ],
+    "cena": 1190000
+  },
+  {
+    "id": "n6",
+    "nazov": "2-izbový byt v novostavbe",
+    "lokalita": "Žilina – Vlčince",
+    "typ": "byt",
+    "izby": 2,
+    "rozloha": 55,
+    "popis": "Novostavba s balkónom a vlastným parkovacím miestom. Dispozícia s oddelenou spálňou, podlahové kúrenie, tehlový dom.",
+    "obrazky": [
+      "obrazky/n6-1.svg",
+      "obrazky/n6-2.svg",
+      "obrazky/n6-3.svg"
+    ],
+    "cena": 164000
+  },
+  {
+    "id": "n7",
+    "nazov": "Starší rodinný dom na rekonštrukciu",
+    "lokalita": "Prešov – Šalgovík",
+    "typ": "dom",
+    "izby": 4,
+    "rozloha": 110,
+    "popis": "Starší dom z 80. rokov s pozemkom 800 m². Strecha a okná sú v dobrom stave, vnútro vyžaduje kompletnú rekonštrukciu.",
+    "obrazky": [
+      "obrazky/n7-1.svg",
+      "obrazky/n7-2.svg",
+      "obrazky/n7-3.svg"
+    ],
+    "cena": 98000
+  },
+  {
+    "id": "n8",
+    "nazov": "Podkrovný byt s terasou",
+    "lokalita": "Banská Bystrica – centrum",
+    "typ": "byt",
+    "izby": 4,
+    "rozloha": 92,
+    "popis": "Mezonetový podkrovný byt s veľkou strešnou terasou a výhľadom na hrad. Kompletná rekonštrukcia v roku 2022, klimatizácia.",
+    "obrazky": [
+      "obrazky/n8-1.svg",
+      "obrazky/n8-2.svg",
+      "obrazky/n8-3.svg"
+    ],
+    "cena": 249000
+  },
+  {
+    "id": "n9",
+    "nazov": "Tehlový 3-izbový byt",
+    "lokalita": "Trnava – Prednádražie",
+    "typ": "byt",
+    "izby": 3,
+    "rozloha": 72,
+    "popis": "Priestranný byt v tehlovom dome, po čiastočnej rekonštrukcii. Pivnica, tichá lokalita blízko mestskej zóny a vlakovej stanice.",
+    "obrazky": [
+      "obrazky/n9-1.svg",
+      "obrazky/n9-2.svg",
+      "obrazky/n9-3.svg"
+    ],
+    "cena": 178000
+  },
+  {
+    "id": "n10",
+    "nazov": "Rodinný dom v novej štvrti",
+    "lokalita": "Senec – Slnečné jazerá",
+    "typ": "dom",
+    "izby": 5,
+    "rozloha": 138,
+    "popis": "Novostavba rodinného domu v radovej zástavbe, 400 m² pozemok. Tepelné čerpadlo, fotovoltika, dve parkovacie miesta.",
+    "obrazky": [
+      "obrazky/n10-1.svg",
+      "obrazky/n10-2.svg",
+      "obrazky/n10-3.svg"
+    ],
+    "cena": 329000
+  }
+]

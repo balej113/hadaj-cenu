@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hádaj cenu nehnuteľnosti</title>
+  <meta name="description" content="Hra na hádanie cien nehnuteľností. Ukážkové dáta, bez externých pripojení.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="../">Hádaj<span>cenu</span></a>
+    <div class="scorebox" id="scorebox" hidden>
+      <div class="dots" id="roundDots" aria-hidden="true"></div>
+      <strong id="totalScore">0 b</strong>
+    </div>
+  </header>
+
+  <main id="screenHome" class="screen">
+    <section class="hero">
+      <div>
+        <h1>Koľko stojí tento byt?</h1>
+        <p>Pozri si fotky, lokalitu a rozlohu a tipni cenu nehnuteľnosti. Čím bližšie, tým viac bodov. Hrá sa 5 kôl, maximum je 5 000 bodov.</p>
+      </div>
+      <div class="price-tag-art" aria-hidden="true"><span class="tag-price">? ? ? €</span></div>
+    </section>
+    <div class="start-row">
+      <button type="button" class="btn primary big" id="startBtn">Hrať 5 kôl</button>
+      <p class="best" id="bestScore"></p>
+    </div>
+    <p class="note">Ukážkové dáta: nehnuteľnosti, ceny aj ilustrácie sú vymyslené a slúžia len na predvedenie hry.</p>
+  </main>
+
+  <main id="screenGame" class="screen" hidden>
+    <article class="listing" id="listing">
+      <div class="gallery">
+        <div class="main-img">
+          <img id="mainImg" alt="">
+          <button type="button" class="nav prev" id="prevImg" aria-label="Predchádzajúca fotka">‹</button>
+          <button type="button" class="nav next" id="nextImg" aria-label="Ďalšia fotka">›</button>
+          <span class="counter" id="imgCounter"></span>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+
+      <div class="details">
+        <h2 id="title"></h2>
+        <div class="tags" id="tags"></div>
+        <dl class="aspects" id="aspects"></dl>
+        <p class="desc" id="desc"></p>
+
+        <div class="guess" id="guessPanel">
+          <label class="guess-label" for="guessInput">Tvoj tip</label>
+          <div class="guess-value"><input id="guessInput" type="text" inputmode="numeric" aria-label="Tvoj tip"><span>€</span></div>
+          <input id="slider" type="range" min="0" max="1000" value="500" aria-label="Posúvač ceny">
+          <div class="slider-ends"><span id="sliderMin"></span><span id="sliderMax"></span></div>
+          <button type="button" class="btn primary big" id="guessBtn">Tipnúť cenu</button>
+        </div>
+
+        <div class="result" id="resultPanel" hidden>
+          <div class="reveal-label">Skutočná cena</div>
+          <div class="big-number" id="resActual"></div>
+          <p class="verdict" id="resVerdict"></p>
+          <div class="track" aria-hidden="true">
+            <div class="track-line"></div>
+            <div class="track-gap" id="trackGap"></div>
+            <div class="pin guess-pin" id="pinGuess"><span id="pinGuessLabel"></span></div>
+            <div class="pin actual-pin" id="pinActual"><span>cena</span></div>
+          </div>
+          <p class="per-m2" id="perM2"></p>
+          <div class="points-row"><span>Body za kolo</span><span class="points" id="resPoints"></span></div>
+          <button type="button" class="btn primary big" id="nextBtn">Ďalšia nehnuteľnosť</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <main id="screenEnd" class="screen" hidden>
+    <section class="end">
+      <p class="end-label">Konečné skóre</p>
+      <div class="price-tag"><p class="end-score tag-price" id="endScore"></p></div>
+      <p class="end-msg" id="endMsg"></p>
+      <ol class="end-list" id="endList"></ol>
+      <div class="end-actions">
+        <button type="button" class="btn primary big" id="againBtn">Hrať znova</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Školský projekt · dáta sa načítavajú z lokálneho súboru nehnutelnosti.json</footer>
+  <script src="app.js"></script>
+</body>
+</html>

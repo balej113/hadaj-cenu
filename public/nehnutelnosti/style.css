@@ -1,0 +1,5 @@
+/* Doplnky k ../style.css */
+a.logo { text-decoration: none; display: inline-block; }
+.note { color: var(--muted); font-size: 14px; max-width: 34em; margin-top: 20px; }
+.per-m2 { color: var(--muted); margin: 0 0 4px; font-size: 14px; }
+.main-img img { background: #fff; }

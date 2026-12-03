@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+<rect width="800" height="520" fill="#d6efff"/>
+<circle cx="626" cy="90" r="42" fill="#fff6c8"/>
+<rect y="400" width="800" height="120" fill="#8fbf74"/>
+<rect x="230" y="250" width="340" height="150" fill="#d98c6a"/>
+<polygon points="210,250 400,150 590,250" fill="#6b3f35"/>
+<rect x="370" y="320" width="60" height="80" fill="#4a3322"/>
+<rect x="260" y="290" width="70" height="55" fill="#bfe0f5"/>
+<rect x="470" y="290" width="70" height="55" fill="#bfe0f5"/>
+<rect x="590" y="330" width="110" height="70" fill="#b7b7b7"/>
+<text x="20" y="504" font-family="sans-serif" font-size="14" fill="#10162f" opacity=".6">Ukážková ilustrácia</text>
+</svg>
