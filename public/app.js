@@ -295,20 +295,66 @@ function loadWithFallback(img, src, sizes, onFail, memo = { i: 0 }) {
 }
 
 const THUMB_SIZES = [[200, 150]];
-// Sauto CDN pustí len niektoré rozmery, preto skúšame od najväčších po najmenšie (200 × 150 funguje vždy).
-const MAIN_SIZES = [[1024, 768], [800, 600], [640, 480], [500, 375], [400, 300], [320, 240], [300, 225], [250, 188], [200, 150]];
-const mainMemo = { i: 0 };
+// --- Hlavná fotka: nájdeme najväčšie rozlíšenie, ktoré Sauto CDN pustí ---
+// CDN povoľuje len niektoré kombinácie rozmeru a režimu, preto ich vyskúšame naraz a vezmeme najväčšiu fotku.
+const PROBE_WIDTHS = [1600, 1280, 1024, 800, 640, 500, 400, 320, 300, 250, 200];
+const PROBE_MODES = [3, 1, 2];
+const mainMemo = { w: null, m: null };   // čo naposledy fungovalo
 
+const sizedUrl = (src, w, m) => `${src}?fl=res,${w},${Math.round(w * 0.75)},${m}|jpg,80,,1`;
+
+function probe(url) {
+  return new Promise((resolve) => {
+    const im = new Image();
+    im.referrerPolicy = "no-referrer";
+    im.onload = () => resolve({ url, w: im.naturalWidth, h: im.naturalHeight });
+    im.onerror = () => resolve(null);
+    im.src = url;
+  });
+}
+
+async function bestPhoto(src) {
+  if (!/sdn\.cz\//.test(src) || src.includes("?")) return probe(src);
+  if (mainMemo.w) {                                    // najprv to, čo fungovalo minule
+    const quick = await probe(sizedUrl(src, mainMemo.w, mainMemo.m));
+    if (quick) return quick;
+  }
+  const tries = [];
+  for (const w of PROBE_WIDTHS) for (const m of PROBE_MODES) tries.push({ w, m, p: probe(sizedUrl(src, w, m)) });
+  const bare = probe(src);
+  const found = [];
+  for (const t of tries) { const r = await t.p; if (r) found.push({ ...r, req: t }); }
+  const plain = await bare;
+  if (plain) found.push({ ...plain, req: null });
+  found.sort((a, b) => b.w - a.w);
+  const best = found[0];
+  if (best?.req) { mainMemo.w = best.req.w; mainMemo.m = best.req.m; }
+  return best || null;
+}
+
+let photoToken = 0;
 function setImage(i) {
   const imgs = state.item.images;
   state.imgIndex = (i + imgs.length) % imgs.length;
   const main = $("mainImg");
-  loadWithFallback(main, imgs[state.imgIndex], MAIN_SIZES, () => {
-    main.removeAttribute("src");
-    $("imgCounter").textContent = "Fotka sa nenačítala";
-  }, mainMemo);
-  $("mainImg").alt = state.item.title;
-  $("imgCounter").textContent = `${state.imgIndex + 1} / ${imgs.length}`;
+  const token = ++photoToken;
+  const label = `${state.imgIndex + 1} / ${imgs.length}`;
+  $("imgCounter").textContent = label;
+  main.alt = state.item.title;
+  main.referrerPolicy = "no-referrer";
+  main.removeAttribute("src");
+  // hneď ukážeme malý náhľad (ten funguje vždy), potom ho vymeníme za najväčšiu dostupnú fotku
+  const thumb = $("thumbs").children[state.imgIndex]?.querySelector("img");
+  if (thumb?.complete && thumb.naturalWidth) main.src = thumb.src;
+  bestPhoto(imgs[state.imgIndex]).then((best) => {
+    if (token !== photoToken) return;                  // medzitým sa zobrazila iná fotka
+    if (best) {
+      main.src = best.url;
+      $("imgCounter").textContent = `${label} · ${best.w}×${best.h} px`;
+    } else if (!main.getAttribute("src")) {
+      $("imgCounter").textContent = "Fotka sa nenačítala";
+    }
+  });
   [...$("thumbs").children].forEach((b, j) => b.classList.toggle("active", j === state.imgIndex));
 }
 $("prevImg").addEventListener("click", () => setImage(state.imgIndex - 1));
