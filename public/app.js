@@ -1,7 +1,7 @@
 // Hádaj cenu – logika hry v prehliadači
 const ROUNDS = 5;
 const TIERS = {
-  auta: { lacne: [800, 20000], drahe: [20000, 80000] }, // € (Sauto.cz, prepočet z Kč); bez strednej úrovne
+  auta: { lacne: [800, 20000], drahe: [20000, 250000] }, // € (Sauto.cz, prepočet z Kč); bez strednej úrovne
   hodinky: { lacne: [20, 300], stredne: [300, 3000], drahe: [3000, 150000] },
   cokolvek: { lacne: [1, 50], stredne: [50, 500], drahe: [500, 30000] },
 };
@@ -117,17 +117,32 @@ async function loadCars() {
   return carsData;
 }
 
+// Každé auto príde práve raz, kým sa nevystriedajú všetky; potom sa poradie premieša nanovo
+// (a prvé auto nového kola nie je to isté ako posledné z predchádzajúceho). Poradie si pamätáme aj medzi hrami.
+function nextCarId(tier, ids) {
+  const qKey = `queue-${tier}`, lastKey = `last-${tier}`;
+  let queue = store.get(qKey, []).filter((id) => ids.includes(id));
+  if (!queue.length) {
+    queue = [...ids];
+    for (let i = queue.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [queue[i], queue[j]] = [queue[j], queue[i]];
+    }
+    const last = store.get(lastKey, null);
+    if (queue.length > 1 && queue[queue.length - 1] === last) [queue[0], queue[queue.length - 1]] = [queue[queue.length - 1], queue[0]];
+  }
+  const id = queue.pop();
+  store.set(qKey, queue);
+  store.set(lastKey, id);
+  return id;
+}
+
 async function loadCarItem() {
   const [min, max] = TIERS.auta[state.tier];
   const tierCars = (await loadCars()).filter((c) => c.cena >= min && c.cena < max);
   if (!tierCars.length) throw new Error("V tejto úrovni nie sú žiadne autá.");
-  let fresh = tierCars.filter((c) => !seen.has(c.id));
-  if (!fresh.length) {                       // všetko už videné → začneme odznova
-    tierCars.forEach((c) => seen.delete(c.id));
-    fresh = tierCars;
-  }
-  const c = fresh[Math.floor(Math.random() * fresh.length)];
-  markSeen(c.id);
+  const id = nextCarId(state.tier, tierCars.map((c) => c.id));
+  const c = tierCars.find((x) => x.id === id);
   return {
     id: c.id,
     title: c.nazov,

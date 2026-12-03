@@ -754,5 +754,761 @@
    "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzgHIiFLOF/b68e.jpeg",
    "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDkRIiFLOi/abbc.jpeg"
   ]
+ },
+ {
+  "id": "211567127",
+  "nazov": "BMW Řada 3, BMW 335i xDrive 250 kW M paket",
+  "cena": 20550,
+  "mena": "EUR",
+  "cena_czk": 499900,
+  "rok": 2012,
+  "km": 92000,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Strakonice, Jihočeský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacCfvIiNm62/9c31.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFt2PIiNnFi/4a71.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVcBWEIiNnKs/cb0c.jpeg"
+  ]
+ },
+ {
+  "id": "211567085",
+  "nazov": "Škoda Yeti, 1.2 TSI 2012",
+  "cena": 5400,
+  "mena": "EUR",
+  "cena_czk": 132000,
+  "rok": 2012,
+  "km": 142300,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Chomutov, Ústecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkB3Uh3BvIIiNZlb/bba2.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeCOAIiNZl9/e95b.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVcBa0IiNZnV/1db6.jpeg"
+  ]
+ },
+ {
+  "id": "211567052",
+  "nazov": "Škoda Octavia, 1.9 TDI 96 kw Laurin a Klement",
+  "cena": 1440,
+  "mena": "EUR",
+  "cena_czk": 35000,
+  "rok": 2004,
+  "km": 225000,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Liberec, Liberecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJBaJIiNrYV/447c.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cBmTIiNc3k/6792.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cBmTIiNc4P/b515.jpeg"
+  ]
+ },
+ {
+  "id": "211501485",
+  "nazov": "Škoda Kodiaq, SPORTLINE 147kW PANO TAŽNÝ 4x4",
+  "cena": 33700,
+  "mena": "EUR",
+  "cena_czk": 819977,
+  "rok": 2023,
+  "km": 74000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "FredCars",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrZaXiUPIcP7Xq/b555.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8C2jA7USIcP7bt/9f66.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8CJY3HUNIcP7cS/c6dc.jpeg"
+  ]
+ },
+ {
+  "id": "211407981",
+  "nazov": "Škoda Superb, L&K 147kW 4x4 WEBASTO TAŽNÝ",
+  "cena": 28750,
+  "mena": "EUR",
+  "cena_czk": 699977,
+  "rok": 2023,
+  "km": 99000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "FredCars",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCEwoKOgCISTiEC/3dd2.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBSHZcD2qRISTiGL/5787.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkC4TclELDYISTiIq/16fb.jpeg"
+  ]
+ },
+ {
+  "id": "211522872",
+  "nazov": "Škoda Kodiaq, L&K 147kW DSG 4x4 NEZ.TOP PANO",
+  "cena": 32850,
+  "mena": "EUR",
+  "cena_czk": 799977,
+  "rok": 2023,
+  "km": 99000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "FredCars",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrBSIouBWdCIeAGMP/56cf.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CBUdffw0IeAGNi/4007.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrBvJtcSJcIeAGOP/a26d.jpeg"
+  ]
+ },
+ {
+  "id": "211547394",
+  "nazov": "Volkswagen Sharan, HIGHLINE DSG 4x4 7MÍST 135kW",
+  "cena": 24650,
+  "mena": "EUR",
+  "cena_czk": 599977,
+  "rok": 2018,
+  "km": 120000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "FredCars",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/nOcRhi5X5HCQxatTZIg3aHj/e016.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4BKSj7CJ7Ig3aIu/8759.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kO20jS1CRvDLhSaGGfIg3aKb/cd35.jpeg"
+  ]
+ },
+ {
+  "id": "211567154",
+  "nazov": "Škoda Octavia, 1.6TDi,ČR",
+  "cena": 2050,
+  "mena": "EUR",
+  "cena_czk": 50000,
+  "rok": 2012,
+  "km": 363402,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBJIIiNhAt/33a4.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aEgWIiNhBc/8678.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiEXWIiNhCw/d768.jpeg"
+  ]
+ },
+ {
+  "id": "211567151",
+  "nazov": "Opel Astra, 1.7DTH,ČR",
+  "cena": 1440,
+  "mena": "EUR",
+  "cena_czk": 35000,
+  "rok": 2006,
+  "km": 211957,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhBFIIiNg7l/19a4.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzBJHIiNg8T/acd0.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkB3Uh3BvUIiNg9D/dc66.jpeg"
+  ]
+ },
+ {
+  "id": "211567148",
+  "nazov": "Peugeot 206, 1.4i",
+  "cena": 820,
+  "mena": "EUR",
+  "cena_czk": 20000,
+  "rok": 2003,
+  "km": 109519,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cBnhIiNg43/77f5.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFt2TIiNg5f/9929.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzBJzIiNg6C/973b.jpeg"
+  ]
+ },
+ {
+  "id": "211567145",
+  "nazov": "Škoda Fabia, 1.4 TDI,ČR",
+  "cena": 2830,
+  "mena": "EUR",
+  "cena_czk": 69000,
+  "rok": 2017,
+  "km": 265281,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeCOAIiNg0q/1704.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBJcIiNg1t/cb58.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aEh7IiNg2W/857e.jpeg"
+  ]
+ },
+ {
+  "id": "211567142",
+  "nazov": "Ford Fiesta, 1.3i,1.maj,ČR",
+  "cena": 1850,
+  "mena": "EUR",
+  "cena_czk": 45000,
+  "rok": 2007,
+  "km": 125538,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBKaIiNgwZ/defa.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVcBwqIiNgxH/1765.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkB3Uh3BvIIiNgyp/c76d.jpeg"
+  ]
+ },
+ {
+  "id": "211567139",
+  "nazov": "Citroën C5 Aircross, 1.5HDi,ČR",
+  "cena": 20550,
+  "mena": "EUR",
+  "cena_czk": 500000,
+  "rok": 2022,
+  "km": 32004,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBKaIiNgsh/5318.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBKqIiNgtG/09fe.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeCWPIiNgtq/7193.jpeg"
+  ]
+ },
+ {
+  "id": "211567136",
+  "nazov": "Audi A4, 3.0TDi UAZ729575,ČR",
+  "cena": 4070,
+  "mena": "EUR",
+  "cena_czk": 99000,
+  "rok": 2007,
+  "km": 220874,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeCWPIiNgpF/bf12.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJBg9IiNgqK/a904.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFt2DIiNgqv/b90e.jpeg"
+  ]
+ },
+ {
+  "id": "211567133",
+  "nazov": "Škoda Octavia, 2.0TDi",
+  "cena": 9850,
+  "mena": "EUR",
+  "cena_czk": 240000,
+  "rok": 2016,
+  "km": 223135,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Hlavní město Praha",
+  "predajca": "Auto ESA",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzBKJIiNgjW/60ab.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeCWbIiNgkV/24e4.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkBvRVLBmUIiNgli/7f1d.jpeg"
+  ]
+ },
+ {
+  "id": "210647105",
+  "nazov": "Škoda Octavia, Škoda Octavia 3 RS 2.0tdi",
+  "cena": 9050,
+  "mena": "EUR",
+  "cena_czk": 220000,
+  "rok": 2014,
+  "km": 257000,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Praha-východ, Středočeský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qC_B/nO2CysqjGrud5yN4GG9ht49/d2f3.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qC_B/nO2CysqjGrud5yN4GG9huIE/1865.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qC_B/kQMlcCt5zmUKhkJLdG9hugk/3925.jpeg"
+  ]
+ },
+ {
+  "id": "211133880",
+  "nazov": "Mini One, 1.5 75 kW, 44tis. km, nová STK",
+  "cena": 10250,
+  "mena": "EUR",
+  "cena_czk": 249900,
+  "rok": 2018,
+  "km": 44300,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Hradec Králové, Královéhradecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRD1EvuDJjH0DAca/e5bf.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRZSJdCUrH0DAdB/271b.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKREBG8FCm2H0DAfL/18a2.jpeg"
+  ]
+ },
+ {
+  "id": "211060467",
+  "nazov": "Mercedes-Benz Třídy E, 2.0 E200 W213 9G tronic",
+  "cena": 11400,
+  "mena": "EUR",
+  "cena_czk": 278000,
+  "rok": 2017,
+  "km": 488700,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Chomutov, Ústecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qF_A/nOdL4BtPEyBHthwBVhHtMHRQ/a72c.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_A/k0OqwCKRD1EvuDw8HtMHLA/7955.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_A/k0OqwCKRDgcHsGclHtMHYO/15bc.jpeg"
+  ]
+ },
+ {
+  "id": "211403298",
+  "nazov": "Ford Mondeo, Ford Mondeo Kombi 2.2 TDCi",
+  "cena": 4110,
+  "mena": "EUR",
+  "cena_czk": 99999,
+  "rok": 2009,
+  "km": 176000,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Brno-venkov, Jihomoravský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkB87eWDyQXIR2O1C/f848.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkbxLFEAcRIR2O87/1a8d.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBSHZcDuwSIR2PGy/4b11.jpeg"
+  ]
+ },
+ {
+  "id": "211506441",
+  "nazov": "Audi Q7, 4.2 TDI - 250kW, SLINE",
+  "cena": 9450,
+  "mena": "EUR",
+  "cena_czk": 230000,
+  "rok": 2009,
+  "km": 350000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Písek, Jihočeský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrCjjIUMyzIcwJlR/28e2.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8BdE7tOs6IcwJmw/6fe9.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir80eAkwoIIcwJod/290c.jpeg"
+  ]
+ },
+ {
+  "id": "211107153",
+  "nazov": "Cupra Ateca, 2.0 TSI, servisováno",
+  "cena": 23400,
+  "mena": "EUR",
+  "cena_czk": 569000,
+  "rok": 2020,
+  "km": 94000,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Brno-město, Jihomoravský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRB7OXggOHxzmC7/ba16.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/nOdL4BtPEyCi6LRBJ5HxzmEk/8cc8.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKREB0TcCtOHxzmHc/0a32.jpeg"
+  ]
+ },
+ {
+  "id": "211002690",
+  "nazov": "BMW X5, M50d, vyměněný motor",
+  "cena": 28700,
+  "mena": "EUR",
+  "cena_czk": 699000,
+  "rok": 2019,
+  "km": 361000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qE_C/nPYADvcUkmBFAg3CpOHnEjcG/63ae.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkB87eWD1t5IR3Mvb/433d.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qE_C/nPYADvcUkmDOhBEC13HnEe62/1d0b.jpeg"
+  ]
+ },
+ {
+  "id": "211244365",
+  "nazov": "Škoda Octavia, Škoda Octavia IV 1.5 TSI STYLE",
+  "cena": 17650,
+  "mena": "EUR",
+  "cena_czk": 429000,
+  "rok": 2023,
+  "km": 47800,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Praha-západ, Středočeský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/nCR9NVflLChOIjTxfIBaJV7/4111.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFDbqUhBC47IBaJ0b/e7f9.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFnIwlcb7IBaJyM/937e.jpeg"
+  ]
+ },
+ {
+  "id": "211566959",
+  "nazov": "Volkswagen T-Cross, Speciální edice UNITED",
+  "cena": 14750,
+  "mena": "EUR",
+  "cena_czk": 359000,
+  "rok": 2020,
+  "km": 100475,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Hlavní město Praha",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFtx9IiMeTj/b13d.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkBvRVLBmYIiMdch/4a13.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NBjCIiMexo/8477.jpeg"
+  ]
+ },
+ {
+  "id": "209007924",
+  "nazov": "Opel Insignia, Opel Insignia Country 4x4",
+  "cena": 7350,
+  "mena": "EUR",
+  "cena_czk": 179000,
+  "rok": 2013,
+  "km": 129000,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Trutnov, Královéhradecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_oc_B/kcukOQcMmBKdMEDfaEGqqqa/07d1.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_oc_B/nPvSisOTaMDQ9xRBbSEGqqnZ/afb4.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_oc_B/kcukOQcMmmtzdDUdEGqqo5/8248.jpeg"
+  ]
+ },
+ {
+  "id": "211567040",
+  "nazov": "Porsche Panamera, Panamera Turbo",
+  "cena": 47200,
+  "mena": "EUR",
+  "cena_czk": 1149000,
+  "rok": 2015,
+  "km": 68000,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Svitavy, Pardubický kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVcBcEIiNLol/1b16.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVcBcEIiNLrQ/7ebd.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFt2PIiNLuB/23fd.jpeg"
+  ]
+ },
+ {
+  "id": "211464591",
+  "nazov": "Hyundai ix20, 1.4CVVT 66KW 1.MAJ 33 890KM!!",
+  "cena": 10650,
+  "mena": "EUR",
+  "cena_czk": 259000,
+  "rok": 2016,
+  "km": 33890,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Plzeň-město, Plzeňský kraj",
+  "predajca": "Auta - Michal Božek",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdk3RI9CnF2IbwzFN/98f6.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdkCfcGaCJfBIbwzPX/1282.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCEwoKCdPKIbwzYV/4cb2.jpeg"
+  ]
+ },
+ {
+  "id": "211464648",
+  "nazov": "Škoda Roomster, 1.2HTP 51KW 2.MAJ SPOLEHLIVÉ!!",
+  "cena": 2420,
+  "mena": "EUR",
+  "cena_czk": 59000,
+  "rok": 2007,
+  "km": 148791,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Plzeň-město, Plzeňský kraj",
+  "predajca": "Auta - Michal Božek",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrDfmLPLfRIcTnHg/4f76.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8CBUdfUOIcTnNx/77e1.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrCsKl8ULIcTnU4/5ea6.jpeg"
+  ]
+ },
+ {
+  "id": "211567028",
+  "nazov": "Mercedes-Benz CLA, CLA 250e EQ dph",
+  "cena": 30000,
+  "mena": "EUR",
+  "cena_czk": 730000,
+  "rok": 2024,
+  "km": 36400,
+  "palivo": "Hybridní",
+  "prevodovka": "Automatická",
+  "lokalita": "Most, Ústecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIE7OIiM60L/f3c0.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZCA4IiM7QN/f07e.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacCedIiM8AY/13dd.jpeg"
+  ]
+ },
+ {
+  "id": "211523568",
+  "nazov": "Fiat Tipo, 1.4 70KW VELMI PĚKNÉ,CELOROK!!",
+  "cena": 8200,
+  "mena": "EUR",
+  "cena_czk": 199000,
+  "rok": 2017,
+  "km": 99710,
+  "palivo": "Benzín",
+  "prevodovka": "Manuální",
+  "lokalita": "Plzeň-město, Plzeňský kraj",
+  "predajca": "Auta - Michal Božek",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrCDO2HBY4wIgHAA8/9840.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BboYFBUwbIgHAFb/87d7.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BjpueBstNIgHAJL/512c.jpeg"
+  ]
+ },
+ {
+  "id": "211262010",
+  "nazov": "Mercedes-Benz GLA, AMG GLA45 EDITION 1 2014",
+  "cena": 24250,
+  "mena": "EUR",
+  "cena_czk": 590000,
+  "rok": 2014,
+  "km": 120000,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Rychnov nad Kněžnou, Královéhradecký kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFW9k4NpbIDqvwN/9b4b.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/kcKfrMAkFnIwlrb4IDqv1m/8670.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qG_A/nCR9NVflLBkanYnArIDqv8C/92be.jpeg"
+  ]
+ },
+ {
+  "id": "211567061",
+  "nazov": "BMW M2, M2 Coupe",
+  "cena": 65700,
+  "mena": "EUR",
+  "cena_czk": 1599000,
+  "rok": 2026,
+  "km": 9268,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Praha-východ, Středočeský kraj",
+  "predajca": "RENOCAR, a.s.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiEUcIiNEmF/253c.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZCBOIiNEnS/a433.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsBJcIiNEoD/9f17.jpeg"
+  ]
+ },
+ {
+  "id": "211328631",
+  "nazov": "Škoda Superb, Škoda Superb 3 - 2.0 TDI 110kW",
+  "cena": 13350,
+  "mena": "EUR",
+  "cena_czk": 325000,
+  "rok": 2020,
+  "km": 170600,
+  "palivo": "Nafta",
+  "prevodovka": "Manuální",
+  "lokalita": "Brno-město, Jihomoravský kraj",
+  "predajca": null,
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkBcInfFX10IUMo5e/b28b.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCMOiiBpBMIUMpBz/9d6a.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCEwoKBp9TIUMo8x/64ec.jpeg"
+  ]
+ },
+ {
+  "id": "211560566",
+  "nazov": "BMW X1, 20d xDrive, Záruka, Tažné",
+  "cena": 34850,
+  "mena": "EUR",
+  "cena_czk": 848000,
+  "rok": 2025,
+  "km": 48000,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/kOazwPjwSFBHqHlBHuIho2iV/b745.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aBYdIho2j4/124c.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbOX2ZBmEIho2lR/4585.jpeg"
+  ]
+ },
+ {
+  "id": "211543734",
+  "nazov": "BMW X3, M50 293KW 4x4 NEZÁVISLÉ TAŽNÉ",
+  "cena": 67300,
+  "mena": "EUR",
+  "cena_czk": 1638000,
+  "rok": 2025,
+  "km": 28900,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BEqULBdGBIgZxqu/c23a.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/oPX96rkix4NbOlFUIgZxrW/6743.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BjpueBwmvIgZxsA/4cef.jpeg"
+  ]
+ },
+ {
+  "id": "211543290",
+  "nazov": "BMW X7, 40xD M-SPORT MASÁŽE NEZÁVISLÉ",
+  "cena": 90300,
+  "mena": "EUR",
+  "cena_czk": 2198000,
+  "rok": 2026,
+  "km": 24700,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nOcRhi5X5HCQxatD1QIgX2dx/aa3e.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/kPXU1fy4LrCDO2HBbn9IgX2ea/46f8.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nOcRhi5X5HBLCA2D2SIgX2e8/ed7b.jpeg"
+  ]
+ },
+ {
+  "id": "211542126",
+  "nazov": "Audi SQ7, 320KW VZDUCH NEZÁVISLÉ MASÁŽE",
+  "cena": 67700,
+  "mena": "EUR",
+  "cena_czk": 1648000,
+  "rok": 2020,
+  "km": 86500,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BboYFBXB2IgU3SV/ed9a.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BjpueBu8wIgU3UM/a26e.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8ClOypBhA3IgU3Tk/0370.jpeg"
+  ]
+ },
+ {
+  "id": "211524486",
+  "nazov": "BMW X4, M40D 250KW NEZAVISLÉ TAŽNÉ 4X4",
+  "cena": 47150,
+  "mena": "EUR",
+  "cena_czk": 1148000,
+  "rok": 2023,
+  "km": 59200,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3Hy67IeGUCt/416d.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BboYFp2YIeGUDQ/a9ac.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CBUdfjyxIeGUDt/6c0a.jpeg"
+  ]
+ },
+ {
+  "id": "211524483",
+  "nazov": "Audi Q7, S-LINE 250KW 4X4 VZDUCH",
+  "cena": 40600,
+  "mena": "EUR",
+  "cena_czk": 988000,
+  "rok": 2022,
+  "km": 84500,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3Hy7SIeGTlY/5f9a.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8BboYFp06IeGTl5/bcf6.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_C/nPx0D3Tir8CJY3Hy7SIeGTmY/480a.jpeg"
+  ]
+ },
+ {
+  "id": "211503549",
+  "nazov": "Volkswagen Tayron, R-LINE 4X4 142KW NOVÉ VOZIDLO!",
+  "cena": 51250,
+  "mena": "EUR",
+  "cena_czk": 1248000,
+  "rok": 2026,
+  "km": 100,
+  "palivo": "Nafta",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrCDO2HMENIchmKE/fdaa.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8CBUdfHUXIchmKp/c2ce.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8BjpueMuKIchmMm/0934.jpeg"
+  ]
+ },
+ {
+  "id": "211487934",
+  "nazov": "BMW X7, M40 M-SPORT MASÁŽE NEZÁVISLÉ",
+  "cena": 81700,
+  "mena": "EUR",
+  "cena_czk": 1988000,
+  "rok": 2025,
+  "km": 22700,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4BKSj7cdIgkaOr/96a3.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/oPX96rkix4NbOl0fIgkaPT/1b59.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qI_A/nPx0D3Tir8CJY3HBnaFIgkaP1/2511.jpeg"
+  ]
+ },
+ {
+  "id": "211466613",
+  "nazov": "Porsche 911, Carrera GTS 398KW TOP VÝBAVA",
+  "cena": 196800,
+  "mena": "EUR",
+  "cena_czk": 4790000,
+  "rok": 2025,
+  "km": 17800,
+  "palivo": "Benzín",
+  "prevodovka": "Automatická",
+  "lokalita": "Ostrava-město, Moravskoslezský kraj",
+  "predajca": "AUTOCENT CZ s.r.o.",
+  "fotky": [
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/kb4JgeTdkbxLFtEuIYw9NM/6e4b.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCM3uZB7lHIYw9Nr/9088.jpeg",
+   "https://d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TDMnNbBz4bIYw9OO/5024.jpeg"
+  ]
  }
 ]

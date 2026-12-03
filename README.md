@@ -52,3 +52,8 @@ Odteraz sa každá zmena nahraná na GitHub automaticky nasadí.
 - `EBAY_CURRENCY` – predvolene `EUR`
 
 Cenové pásma a kategórie sa menia v `netlify/functions/ebay.mjs` (objekt `CATEGORIES`) a v `public/app.js` (objekt `TIERS`).
+
+
+## Pridanie ďalších áut
+
+Nahraj ďalší súbor `sauto_raw_3.json` (alebo `sauto_raw_N.json`) do koreňa repozitára. Netlify pri builde spustí `node tools/build_cars.mjs`, ktorý všetky `sauto_raw*.json` spojí do `public/cars.json` (bez duplicít, ceny v €, kurz 24,34 Kč/€). Autá idú v zamiešanom poradí, každé raz za kolo cyklu, a nikdy nie to isté dvakrát po sebe.
