@@ -1,7 +1,7 @@
 // Hádaj cenu – logika hry v prehliadači
 const ROUNDS = 5;
 const TIERS = {
-  auta: { lacne: [800, 12000], stredne: [12000, 30000], drahe: [30000, 100000] }, // € (Sauto.cz, prepočet z Kč)
+  auta: { lacne: [800, 20000], drahe: [20000, 80000] }, // € (Sauto.cz, prepočet z Kč); bez strednej úrovne
   hodinky: { lacne: [20, 300], stredne: [300, 3000], drahe: [3000, 150000] },
   cokolvek: { lacne: [1, 50], stredne: [50, 500], drahe: [500, 30000] },
 };
@@ -69,7 +69,13 @@ function updateHome() {
   document.querySelectorAll("[data-tier]").forEach((b) =>
     b.classList.toggle("selected", b.dataset.tier === state.tier));
   const tiers = TIERS[state.category || "auta"];
+  if (state.tier && !tiers[state.tier]) state.tier = null;          // úroveň, ktorú kategória nemá
+  document.querySelectorAll("[data-tier]").forEach((b) => {
+    b.hidden = !tiers[b.dataset.tier];
+    b.classList.toggle("selected", b.dataset.tier === state.tier);
+  });
   document.querySelectorAll("[data-range]").forEach((el) => {
+    if (!tiers[el.dataset.range]) return;
     const [a, b] = tiers[el.dataset.range];
     el.textContent = `${fmt(a, CURRENCY[state.category || "auta"])} – ${fmt(b, CURRENCY[state.category || "auta"])}`;
   });
@@ -240,7 +246,7 @@ function renderItem() {
     b.type = "button";
     b.setAttribute("aria-label", `Fotka ${i + 1}`);
     const img = document.createElement("img");
-    loadWithFallback(img, src.replace("s-l1600.", "s-l140."), 200, 150);
+    loadWithFallback(img, src.replace("s-l1600.", "s-l140."), THUMB_SIZES);
     img.alt = "";
     img.loading = "lazy";
     b.append(img);
@@ -262,19 +268,16 @@ function renderItem() {
   setGuess(sliderToPrice(500));
 }
 
-// Fotky zo Sauto.cz (CDN sdn.cz) sa spoľahlivo zobrazia s parametrami veľkosti, preto skúšame viac tvarov adresy.
-function photoVariants(src, w, h) {
+// Fotky zo Sauto.cz (CDN sdn.cz) sa zobrazia s parametrami veľkosti. Veľké rozmery CDN odmieta,
+// preto skúšame postupne menšie a nakoniec pôvodnú adresu.
+function photoVariants(src, sizes) {
   if (!/sdn\.cz\//.test(src) || src.includes("?")) return [src];
-  return [
-    `${src}?fl=exf|res,${w},${h},1|jpg,80,,1`,
-    src,
-    `${src}?fl=res,${w},${h},3|jpg,80,,1`,
-  ];
+  return [...sizes.map(([w, h]) => `${src}?fl=exf|res,${w},${h},1|jpg,80,,1`), src];
 }
 
 // Pripojí k <img> postupné skúšanie adries; ak zlyhajú všetky, zavolá onFail.
-function loadWithFallback(img, src, w, h, onFail) {
-  const variants = photoVariants(src, w, h);
+function loadWithFallback(img, src, sizes, onFail) {
+  const variants = photoVariants(src, sizes);
   let i = 0;
   img.referrerPolicy = "no-referrer";
   img.onerror = () => {
@@ -285,11 +288,14 @@ function loadWithFallback(img, src, w, h, onFail) {
   img.src = variants[0];
 }
 
+const THUMB_SIZES = [[200, 150]];
+const MAIN_SIZES = [[1024, 768], [800, 600], [640, 480], [400, 300]];
+
 function setImage(i) {
   const imgs = state.item.images;
   state.imgIndex = (i + imgs.length) % imgs.length;
   const main = $("mainImg");
-  loadWithFallback(main, imgs[state.imgIndex], 1280, 960, () => {
+  loadWithFallback(main, imgs[state.imgIndex], MAIN_SIZES, () => {
     main.removeAttribute("src");
     $("imgCounter").textContent = "Fotka sa nenačítala";
   });
