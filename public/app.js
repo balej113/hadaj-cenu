@@ -280,20 +280,24 @@ function photoVariants(src, sizes) {
 }
 
 // Pripojí k <img> postupné skúšanie adries; ak zlyhajú všetky, zavolá onFail.
-function loadWithFallback(img, src, sizes, onFail) {
+// "memo" si pamätá, ktorá adresa naposledy fungovala, aby ďalšie fotky nezačínali od začiatku.
+function loadWithFallback(img, src, sizes, onFail, memo = { i: 0 }) {
   const variants = photoVariants(src, sizes);
-  let i = 0;
+  let i = Math.min(memo.i, variants.length - 1);
   img.referrerPolicy = "no-referrer";
+  img.onload = () => { memo.i = i; };
   img.onerror = () => {
     i++;
     if (i < variants.length) img.src = variants[i];
-    else { img.onerror = null; onFail && onFail(); }
+    else { img.onerror = null; memo.i = 0; onFail && onFail(); }
   };
-  img.src = variants[0];
+  img.src = variants[i];
 }
 
 const THUMB_SIZES = [[200, 150]];
-const MAIN_SIZES = [[1024, 768], [800, 600], [640, 480], [400, 300]];
+// Sauto CDN pustí len niektoré rozmery, preto skúšame od najväčších po najmenšie (200 × 150 funguje vždy).
+const MAIN_SIZES = [[1024, 768], [800, 600], [640, 480], [500, 375], [400, 300], [320, 240], [300, 225], [250, 188], [200, 150]];
+const mainMemo = { i: 0 };
 
 function setImage(i) {
   const imgs = state.item.images;
@@ -302,7 +306,7 @@ function setImage(i) {
   loadWithFallback(main, imgs[state.imgIndex], MAIN_SIZES, () => {
     main.removeAttribute("src");
     $("imgCounter").textContent = "Fotka sa nenačítala";
-  });
+  }, mainMemo);
   $("mainImg").alt = state.item.title;
   $("imgCounter").textContent = `${state.imgIndex + 1} / ${imgs.length}`;
   [...$("thumbs").children].forEach((b, j) => b.classList.toggle("active", j === state.imgIndex));
