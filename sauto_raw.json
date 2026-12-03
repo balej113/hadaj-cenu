@@ -1,0 +1,4599 @@
+{
+  "pagination": {
+    "limit": 50,
+    "offset": 0,
+    "total": 113020
+  },
+  "results": [
+    {
+      "additional_model_name": "ČR 2.0TDI 103KW – 8 SEDADEL",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:47:19",
+      "custom_id": "28912127-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:47:28",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564949,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDg9IiFoHo/1e43.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc1gIiFoIK/ead6.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVaccZIiFoJS/927f.jpeg"
+        }
+      ],
+      "images_total_count": 19,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Brno-venkov",
+        "district_id": 73,
+        "district_seo_name": "brno-venkov",
+        "entity_id": 73,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Jihomoravský kraj",
+        "region_id": 14,
+        "region_seo_name": "jihomoravsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2012-01-01",
+      "model_cb": {
+        "name": "Transporter",
+        "seo_name": "transporter",
+        "value": 6311
+      },
+      "name": "Volkswagen Transporter, ČR 2.0TDI 103KW – 8 SEDADEL",
+      "old_id": null,
+      "premise": {
+        "external_id": 8820,
+        "id": 12863747,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_C/27tsJY.png",
+        "name": "Autobazar Auto Centro - Rajhrad",
+        "old_id": 8820,
+        "seo_name": "auto-centro",
+        "tip_logo_publish": false
+      },
+      "price": 249998,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:47:19",
+      "source": "import_source",
+      "tachometer": 271000,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "3-dveřová 1. majitel ČR",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:35:12",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:46:57",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211564829,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDY0IiFbY2/584d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDmnIiFczq/c4a1.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGOIiFc9I/6eba.jpeg"
+        }
+      ],
+      "images_total_count": 17,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "Jaroměř",
+        "country_id": 112,
+        "district": "Náchod",
+        "district_id": 31,
+        "district_seo_name": "nachod",
+        "entity_id": 14538,
+        "entity_type": "ward",
+        "housenumber": "",
+        "municipality": "Jaroměř",
+        "municipality_id": 2489,
+        "municipality_seo_name": "jaromer",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Královéhradecký kraj",
+        "region_id": 6,
+        "region_seo_name": "kralovehradecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "Jaroměř",
+        "ward_id": 14538,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Audi",
+        "seo_name": "audi",
+        "value": 2
+      },
+      "manufacturing_date": "2015-03-01",
+      "model_cb": {
+        "name": "S3",
+        "seo_name": "s3",
+        "value": 1093
+      },
+      "name": "Audi S3, 3-dveřová 1. majitel ČR",
+      "old_id": null,
+      "premise": null,
+      "price": 499999,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:46:56",
+      "source": "web_source",
+      "tachometer": 107000,
+      "topped": false,
+      "user": {
+        "id": 4525986
+      }
+    },
+    {
+      "additional_model_name": "1.6 CRDI 100kW Style 4x4",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:46:24",
+      "custom_id": "238831e5",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:46:51",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564940,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc1gIiFmuq/5a77.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsGNIiFmv5/d0bb.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeswIiFmwm/f703.jpeg"
+        }
+      ],
+      "images_total_count": 50,
+      "in_operation_date": "2018-09-05",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Žďár nad Sázavou",
+        "district_id": 70,
+        "district_seo_name": "zdar-nad-sazavou",
+        "entity_id": 70,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Kraj Vysočina",
+        "region_id": 13,
+        "region_seo_name": "kraj-vysocina",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Hyundai",
+        "seo_name": "hyundai",
+        "value": 31
+      },
+      "manufacturing_date": "2018-01-01",
+      "model_cb": {
+        "name": "Tucson",
+        "seo_name": "tucson",
+        "value": 1465
+      },
+      "name": "Hyundai Tucson, 1.6 CRDI 100kW Style 4x4",
+      "old_id": null,
+      "premise": {
+        "external_id": 5206,
+        "id": 2133452,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_E_E/1Srb2.jpeg",
+        "name": "D1 CARS s.r.o.",
+        "old_id": 5206,
+        "seo_name": "d1-cars-sro",
+        "tip_logo_publish": false
+      },
+      "price": 329000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:46:24",
+      "source": "import_source",
+      "tachometer": 112026,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0 TDi S-line,garážováno, DPH",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-11-19T06:33:30",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:46:23",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211473276,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TDyA6jCrkNIZqcPB/3007.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TCM3uZCS6qIZqcki/0bc7.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TDrngKEYyMIZqc4f/352b.jpeg"
+        }
+      ],
+      "images_total_count": 29,
+      "in_operation_date": "2017-08-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Chomutov",
+        "district_id": 20,
+        "district_seo_name": "chomutov",
+        "entity_id": 1729,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Chomutov",
+        "municipality_id": 1729,
+        "municipality_seo_name": "chomutov",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Ústecký kraj",
+        "region_id": 4,
+        "region_seo_name": "ustecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Audi",
+        "seo_name": "audi",
+        "value": 2
+      },
+      "manufacturing_date": "2017-07-01",
+      "model_cb": {
+        "name": "Q5",
+        "seo_name": "q5",
+        "value": 1620
+      },
+      "name": "Audi Q5, 2.0 TDi S-line,garážováno, DPH",
+      "old_id": null,
+      "premise": null,
+      "price": 499000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:46:23",
+      "source": "web_source",
+      "tachometer": 181000,
+      "topped": false,
+      "user": {
+        "id": 8505441
+      }
+    },
+    {
+      "additional_model_name": "S Diesel,V8,Platinum Edition",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-10-22T18:10:03",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:45:09",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211328373,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qG_B/kPyfG4fPEeCdpo1N64IJj1NK/183b.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qG_B/nCXhmtHPUChHuME4HIJj1rz/39ba.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qG_B/nCXhmtHPUBL8BsN0XIJj1yr/1189.jpeg"
+        }
+      ],
+      "images_total_count": 25,
+      "in_operation_date": "2017-08-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Chomutov",
+        "district_id": 20,
+        "district_seo_name": "chomutov",
+        "entity_id": 1729,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Chomutov",
+        "municipality_id": 1729,
+        "municipality_seo_name": "chomutov",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Ústecký kraj",
+        "region_id": 4,
+        "region_seo_name": "ustecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Porsche",
+        "seo_name": "porsche",
+        "value": 75
+      },
+      "manufacturing_date": "2017-07-01",
+      "model_cb": {
+        "name": "Cayenne",
+        "seo_name": "cayenne",
+        "value": 1512
+      },
+      "name": "Porsche Cayenne, S Diesel,V8,Platinum Edition",
+      "old_id": null,
+      "premise": null,
+      "price": 1249000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:45:09",
+      "source": "web_source",
+      "tachometer": 61200,
+      "topped": false,
+      "user": {
+        "id": 48469944
+      }
+    },
+    {
+      "additional_model_name": "1,6i (80kW)*TAŽNÉ ZAŘÍZENÍ*",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:45:06",
+      "custom_id": "soft67102",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:45:17",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564931,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDGRIiFkpn/b38b.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacLyIiFkqN/ff63.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBXzIiFkqw/4188.jpeg"
+        }
+      ],
+      "images_total_count": 23,
+      "in_operation_date": "2009-05-05",
+      "is_cebia_smart_code_url_verified": true,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Olomouc",
+        "district_id": 42,
+        "district_seo_name": "olomouc",
+        "entity_id": 42,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Olomoucký kraj",
+        "region_id": 8,
+        "region_seo_name": "olomoucky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Citroën",
+        "seo_name": "citroen",
+        "value": 13
+      },
+      "model_cb": {
+        "name": "Berlingo",
+        "seo_name": "berlingo",
+        "value": 1270
+      },
+      "name": "Citroën Berlingo, 1,6i (80kW)*TAŽNÉ ZAŘÍZENÍ*",
+      "old_id": null,
+      "premise": {
+        "external_id": 46693,
+        "id": 13411042,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_oZ_A/kBkJRwehYBO1ofoyDH1Geh/2e8c.png",
+        "name": "Plus Cars",
+        "old_id": null,
+        "seo_name": "pluscars",
+        "tip_logo_publish": false
+      },
+      "price": 89900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:45:06",
+      "source": "import_source",
+      "tachometer": 205689,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "Sportline 1,5 TSI 110 kW 7-stu",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:45:00",
+      "custom_id": "86PR001401",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:45:16",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564928,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFtGPIiFkg0/4075.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDGRIiFkhu/cd11.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NLXIiFkib/d314.jpeg"
+        }
+      ],
+      "images_total_count": 25,
+      "in_operation_date": "2026-10-23",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Karoq",
+        "seo_name": "karoq",
+        "value": 7665
+      },
+      "name": "Škoda Karoq, Sportline 1,5 TSI 110 kW 7-stu",
+      "old_id": null,
+      "premise": {
+        "external_id": 212,
+        "id": 363852,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_I/iBQ75v.jpeg",
+        "name": "Porsche Praha Prosek",
+        "old_id": 212,
+        "seo_name": "porsche-praha-prosek",
+        "tip_logo_publish": false
+      },
+      "price": 808500,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:45:00",
+      "source": "import_source",
+      "tachometer": 5000,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0d 105 kW X-drive 4x4 klima",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-11-20T15:58:08",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:44:31",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "id": 211484937,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrDfmLPpHnIcz15h/2ca3.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/kPXU1fy4LrCjjIUNqLIcz2XF/a777.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nPx0D3Tir8BEqULP5wIcz2SZ/a46e.jpeg"
+        }
+      ],
+      "images_total_count": 21,
+      "in_operation_date": "2011-05-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Benešov",
+        "district_id": 48,
+        "district_seo_name": "benesov",
+        "entity_id": 3567,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Vlašim",
+        "municipality_id": 3567,
+        "municipality_seo_name": "vlasim",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "BMW",
+        "seo_name": "bmw",
+        "value": 5
+      },
+      "manufacturing_date": "2011-05-01",
+      "model_cb": {
+        "name": "X1",
+        "seo_name": "x1",
+        "value": 5112
+      },
+      "name": "BMW X1, 2.0d 105 kW X-drive 4x4 klima",
+      "old_id": null,
+      "premise": null,
+      "price": 129900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:44:31",
+      "source": "web_source",
+      "tachometer": 188692,
+      "topped": false,
+      "user": {
+        "id": 32961364
+      }
+    },
+    {
+      "additional_model_name": "2.2i 16V 108KW Comfort",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:43:17",
+      "custom_id": "69360678",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:43:34",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564916,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDiNIiFh36/75ca.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGQIiFh5F/da9d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZjxIiFh50/417f.jpeg"
+        }
+      ],
+      "images_total_count": 25,
+      "in_operation_date": "2003-03-25",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Most",
+        "district_id": 25,
+        "district_seo_name": "most",
+        "entity_id": 25,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Ústecký kraj",
+        "region_id": 4,
+        "region_seo_name": "ustecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Opel",
+        "seo_name": "opel",
+        "value": 67
+      },
+      "manufacturing_date": "2003-01-01",
+      "model_cb": {
+        "name": "Vectra",
+        "seo_name": "vectra",
+        "value": 520
+      },
+      "name": "Opel Vectra, 2.2i 16V 108KW Comfort",
+      "old_id": null,
+      "premise": {
+        "external_id": 7999,
+        "id": 13336088,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_gU_j/9mDSZs.png",
+        "name": "AUTO HANOUSEK s.r.o.",
+        "old_id": null,
+        "seo_name": "auto-hanousek-sro",
+        "tip_logo_publish": true
+      },
+      "price": 29900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:43:17",
+      "source": "import_source",
+      "tachometer": 259868,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1,5 Hybrid 4x4",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:14:23",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:42:35",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211564649,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBG1IiFXFy/271a.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NLXIiFXIj/7a0f.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeswIiFXK5/8edf.jpeg"
+        }
+      ],
+      "images_total_count": 9,
+      "in_operation_date": "2024-03-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "Chotíkov",
+        "country_id": 112,
+        "district": "Sokolov",
+        "district_id": 16,
+        "district_seo_name": "sokolov",
+        "entity_id": 5408,
+        "entity_type": "ward",
+        "housenumber": "",
+        "municipality": "Kynšperk nad Ohří",
+        "municipality_id": 1534,
+        "municipality_seo_name": "kynsperk-nad-ohri",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Karlovarský kraj",
+        "region_id": 3,
+        "region_seo_name": "karlovarsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "Chotíkov",
+        "ward_id": 5408,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2023-09-01",
+      "model_cb": {
+        "name": "Yaris Cross",
+        "seo_name": "yaris-cross",
+        "value": 8943
+      },
+      "name": "Toyota Yaris Cross, 1,5 Hybrid 4x4",
+      "old_id": null,
+      "premise": null,
+      "price": 589000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:42:35",
+      "source": "web_source",
+      "tachometer": 24089,
+      "topped": false,
+      "user": {
+        "id": 3311047
+      }
+    },
+    {
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:04:31",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:42:16",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "id": 211564544,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJLSIiFVjQ/5b7c.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc0lIiFVkJ/7e23.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbDhiAqEWZIiFVln/44d8.jpeg"
+        }
+      ],
+      "images_total_count": 17,
+      "in_operation_date": "2022-05-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 3468,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Praha",
+        "municipality_id": 3468,
+        "municipality_seo_name": "praha",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2022-02-01",
+      "model_cb": {
+        "name": "Proace",
+        "seo_name": "proace",
+        "value": 6657
+      },
+      "name": "Toyota Proace",
+      "old_id": null,
+      "premise": null,
+      "price": 360000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:42:16",
+      "source": "web_source",
+      "tachometer": 160000,
+      "topped": false,
+      "user": {
+        "id": 227319370
+      }
+    },
+    {
+      "additional_model_name": "Combi 1.0 TSI Style +",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:41:33",
+      "custom_id": "529289",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:44",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564901,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsGRIiFfIC/6594.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsGNIiFfIg/f317.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKDPWIiFfI9/ac23.jpeg"
+        }
+      ],
+      "images_total_count": 31,
+      "in_operation_date": "2018-01-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Mladá Boleslav",
+        "district_id": 53,
+        "district_seo_name": "mlada-boleslav",
+        "entity_id": 53,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2017-01-01",
+      "model_cb": {
+        "name": "Fabia",
+        "seo_name": "fabia",
+        "value": 707
+      },
+      "name": "Škoda Fabia, Combi 1.0 TSI Style +",
+      "old_id": null,
+      "premise": {
+        "external_id": 155,
+        "id": 183710,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QP_BC/8nQ1QW.png",
+        "name": "HAVEX-auto s.r.o",
+        "old_id": 155,
+        "seo_name": "havex-auto-sro",
+        "tip_logo_publish": false
+      },
+      "price": 228000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:41:33",
+      "source": "import_source",
+      "tachometer": 88392,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "Combi 2.0 TDI 4x4 Elegance",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:41:20",
+      "custom_id": "529280",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:32",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564898,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDGSIiFewa/85f1.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGOIiFew0/6a5b.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NLXIiFexO/4cc4.jpeg"
+        }
+      ],
+      "images_total_count": 29,
+      "in_operation_date": "2013-09-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Mladá Boleslav",
+        "district_id": 53,
+        "district_seo_name": "mlada-boleslav",
+        "entity_id": 53,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2013-01-01",
+      "model_cb": {
+        "name": "Octavia",
+        "seo_name": "octavia",
+        "value": 705
+      },
+      "name": "Škoda Octavia, Combi 2.0 TDI 4x4 Elegance",
+      "old_id": null,
+      "premise": {
+        "external_id": 155,
+        "id": 183710,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QP_BC/8nQ1QW.png",
+        "name": "HAVEX-auto s.r.o",
+        "old_id": 155,
+        "seo_name": "havex-auto-sro",
+        "tip_logo_publish": false
+      },
+      "price": 228000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:41:20",
+      "source": "import_source",
+      "tachometer": 136037,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0TDI*STYLE*IQ*TAŽNÉ*ACC*HUD*",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:41:16",
+      "custom_id": "11638802-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:22",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": true,
+      "id": 211564895,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGPIiFeqx/b556.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBXzIiFerP/5c7f.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkC3TSsGQIiFesM/8215.jpeg"
+        }
+      ],
+      "images_total_count": 13,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Praha-východ",
+        "district_id": 56,
+        "district_seo_name": "praha-vychod",
+        "entity_id": 56,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Passat",
+        "seo_name": "passat",
+        "value": 762
+      },
+      "name": "Volkswagen Passat, 2.0TDI*STYLE*IQ*TAŽNÉ*ACC*HUD*",
+      "old_id": null,
+      "premise": {
+        "external_id": 9214,
+        "id": 13907377,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_H/tDbYBk.png",
+        "name": "GP Cars - Kvalitní vozy se zárukou",
+        "old_id": null,
+        "seo_name": "gp-cars",
+        "tip_logo_publish": false
+      },
+      "price": 789999,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:41:16",
+      "source": "import_source",
+      "tachometer": 25600,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0TDI*R-LINE*4M*7MÍST*MAX.VÝB",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:41:09",
+      "custom_id": "11638800-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:15",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": true,
+      "id": 211564889,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkDnKFtGRIiFefY/c44c.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGRIiFefz/6393.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBG1IiFegR/344d.jpeg"
+        }
+      ],
+      "images_total_count": 14,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Praha-východ",
+        "district_id": 56,
+        "district_seo_name": "praha-vychod",
+        "entity_id": 56,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Tayron",
+        "seo_name": "tayron",
+        "value": 9439
+      },
+      "name": "Volkswagen Tayron, 2.0TDI*R-LINE*4M*7MÍST*MAX.VÝB",
+      "old_id": null,
+      "premise": {
+        "external_id": 9214,
+        "id": 13907377,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_H/tDbYBk.png",
+        "name": "GP Cars - Kvalitní vozy se zárukou",
+        "old_id": null,
+        "seo_name": "gp-cars",
+        "tip_logo_publish": false
+      },
+      "price": 1199999,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:41:09",
+      "source": "import_source",
+      "tachometer": 7100,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.4 TSI 4Motion Trend",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:41:02",
+      "custom_id": "528995",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:17",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564886,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDiMIiFeVX/44a3.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDhXIiFeWT/1d70.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZKDIiFeXR/a1e6.jpeg"
+        }
+      ],
+      "images_total_count": 30,
+      "in_operation_date": "2009-09-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Mladá Boleslav",
+        "district_id": 53,
+        "district_seo_name": "mlada-boleslav",
+        "entity_id": 53,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2009-01-01",
+      "model_cb": {
+        "name": "Tiguan",
+        "seo_name": "tiguan",
+        "value": 1583
+      },
+      "name": "Volkswagen Tiguan, 1.4 TSI 4Motion Trend",
+      "old_id": null,
+      "premise": {
+        "external_id": 155,
+        "id": 183710,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QP_BC/8nQ1QW.png",
+        "name": "HAVEX-auto s.r.o",
+        "old_id": 155,
+        "seo_name": "havex-auto-sro",
+        "tip_logo_publish": false
+      },
+      "price": 128000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:41:02",
+      "source": "import_source",
+      "tachometer": 155735,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.0 TSI DSG Monte Carlo",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:40:45",
+      "custom_id": "528806",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:41:01",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564880,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDhSIiFd3U/066c.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDhSIiFd4S/0ff4.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDmTIiFd5S/0c0c.jpeg"
+        }
+      ],
+      "images_total_count": 34,
+      "in_operation_date": "2023-09-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Mladá Boleslav",
+        "district_id": 53,
+        "district_seo_name": "mlada-boleslav",
+        "entity_id": 53,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2023-01-01",
+      "model_cb": {
+        "name": "Kamiq",
+        "seo_name": "kamiq",
+        "value": 8290
+      },
+      "name": "Škoda Kamiq, 1.0 TSI DSG Monte Carlo",
+      "old_id": null,
+      "premise": {
+        "external_id": 155,
+        "id": 183710,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QP_BC/8nQ1QW.png",
+        "name": "HAVEX-auto s.r.o",
+        "old_id": 155,
+        "seo_name": "havex-auto-sro",
+        "tip_logo_publish": false
+      },
+      "price": 378000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:40:45",
+      "source": "import_source",
+      "tachometer": 117444,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0TDI 103KW HIGHLINE AUTOMAT",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-08-04T09:18:55",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:40:14",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 210874622,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_A/kO7lxrd9zlCpCkJcFWHZJ8go/8385.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_A/kO7lxrd9zlJdsvahTHZJ8Ph/5882.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_A/nO573v8MsNBK7ALC3DHZJ8SR/3229.jpeg"
+        }
+      ],
+      "images_total_count": 9,
+      "in_operation_date": "2014-02-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Domažlice",
+        "district_id": 8,
+        "district_seo_name": "domazlice",
+        "entity_id": 1144,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Domažlice",
+        "municipality_id": 1144,
+        "municipality_seo_name": "domazlice",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Plzeňský kraj",
+        "region_id": 2,
+        "region_seo_name": "plzensky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2014-01-01",
+      "model_cb": {
+        "name": "Sharan",
+        "seo_name": "sharan",
+        "value": 765
+      },
+      "name": "Volkswagen Sharan, 2.0TDI 103KW HIGHLINE AUTOMAT",
+      "old_id": null,
+      "premise": null,
+      "price": 259000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:40:14",
+      "source": "web_source",
+      "tachometer": 208000,
+      "topped": false,
+      "user": {
+        "id": 186820434
+      }
+    },
+    {
+      "additional_model_name": "2,0TDCI**VYHŘ VOLANT+SED**NAVI",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:39:52",
+      "custom_id": "22762156-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:40:02",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564871,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDGOIiFcfT/28cd.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJKcIiFcfz/89da.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGQIiFcgR/2e39.jpeg"
+        }
+      ],
+      "images_total_count": 23,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hodonín",
+        "district_id": 75,
+        "district_seo_name": "hodonin",
+        "entity_id": 75,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Jihomoravský kraj",
+        "region_id": 14,
+        "region_seo_name": "jihomoravsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Ford",
+        "seo_name": "ford",
+        "value": 24
+      },
+      "manufacturing_date": "2020-01-01",
+      "model_cb": {
+        "name": "Focus",
+        "seo_name": "focus",
+        "value": 197
+      },
+      "name": "Ford Focus, 2,0TDCI**VYHŘ VOLANT+SED**NAVI",
+      "old_id": null,
+      "premise": {
+        "external_id": 4236,
+        "id": 2344753,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_C/1HAB4Dd.png",
+        "name": "GRE-CAR, s.r.o.",
+        "old_id": 4236,
+        "seo_name": "gregocar-sro",
+        "tip_logo_publish": false
+      },
+      "price": 243000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:39:52",
+      "source": "import_source",
+      "tachometer": 207931,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "DSG",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:24:31",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:39:48",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211564718,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cGLIiFLGu/a128.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKDQoIiFLQE/8d55.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbTB9PEpIIiFR98/c48f.jpeg"
+        }
+      ],
+      "images_total_count": 9,
+      "in_operation_date": "2017-05-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 3468,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Praha",
+        "municipality_id": 3468,
+        "municipality_seo_name": "praha",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2017-05-01",
+      "model_cb": {
+        "name": "Rapid",
+        "seo_name": "rapid",
+        "value": 6445
+      },
+      "name": "Škoda Rapid, DSG",
+      "old_id": null,
+      "premise": null,
+      "price": 149999,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:39:48",
+      "source": "web_source",
+      "tachometer": 243053,
+      "topped": false,
+      "user": {
+        "id": 84148463
+      }
+    },
+    {
+      "additional_model_name": "1.5 eTSi / 110 kW Love",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:39:43",
+      "custom_id": "O2112006151",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:39:46",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564862,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkD9XNhGQIiFcTl/0286.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacMoIiFcUJ/6fc4.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cK8IiFcUs/2ba9.jpeg"
+        }
+      ],
+      "images_total_count": 4,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Plzeň-město",
+        "district_id": 12,
+        "district_seo_name": "plzen-mesto",
+        "entity_id": 12,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Plzeňský kraj",
+        "region_id": 2,
+        "region_seo_name": "plzensky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Tiguan",
+        "seo_name": "tiguan",
+        "value": 1583
+      },
+      "name": "Volkswagen Tiguan, 1.5 eTSi / 110 kW Love",
+      "old_id": null,
+      "premise": {
+        "external_id": 9060,
+        "id": 12876277,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_m1_A/kO1SI6eo54BFIx4UWwrEE/a3f1.png",
+        "name": "AUTOCENTRUM ŠMUCLER s.r.o. | Plzeň | nové vozy",
+        "old_id": 9060,
+        "seo_name": "autocentrum-smucler-sro-nove-vozy",
+        "tip_logo_publish": false
+      },
+      "price": 849900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:39:43",
+      "source": "import_source",
+      "tachometer": 0,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1,3i 55KW*KLIMATIZACE",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:39:41",
+      "custom_id": "22762155-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:39:51",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564859,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDkNIiFcOD/1bdb.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/n10alaFkP4pDGQIiFcQq/31b2.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDiZIiFcRH/d1d2.jpeg"
+        }
+      ],
+      "images_total_count": 22,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hodonín",
+        "district_id": 75,
+        "district_seo_name": "hodonin",
+        "entity_id": 75,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Jihomoravský kraj",
+        "region_id": 14,
+        "region_seo_name": "jihomoravsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Mazda",
+        "seo_name": "mazda",
+        "value": 48
+      },
+      "manufacturing_date": "2012-01-01",
+      "model_cb": {
+        "name": "2",
+        "seo_name": "2",
+        "value": 405
+      },
+      "name": "Mazda 2, 1,3i 55KW*KLIMATIZACE",
+      "old_id": null,
+      "premise": {
+        "external_id": 4236,
+        "id": 2344753,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_C/1HAB4Dd.png",
+        "name": "GRE-CAR, s.r.o.",
+        "old_id": 4236,
+        "seo_name": "gregocar-sro",
+        "tip_logo_publish": false
+      },
+      "price": 73000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:39:41",
+      "source": "import_source",
+      "tachometer": 172835,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1,6 TURBO  AUTOMAT,7 MÍST",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:38:05",
+      "custom_id": "E4177",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:38:22",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564853,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDkNIiFZtN/c9ef.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDZaIiFZvg/63b4.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDkRIiFZwT/5cf9.jpeg"
+        }
+      ],
+      "images_total_count": 21,
+      "in_operation_date": "2009-04-09",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Teplice",
+        "district_id": 26,
+        "district_seo_name": "teplice",
+        "entity_id": 26,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Ústecký kraj",
+        "region_id": 4,
+        "region_seo_name": "ustecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Citroën",
+        "seo_name": "citroen",
+        "value": 13
+      },
+      "manufacturing_date": "2009-01-01",
+      "model_cb": {
+        "name": "C4 Picasso",
+        "seo_name": "c4-picasso",
+        "value": 1323
+      },
+      "name": "Citroën C4 Picasso, 1,6 TURBO  AUTOMAT,7 MÍST",
+      "old_id": null,
+      "premise": {
+        "external_id": 9505,
+        "id": 13103693,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_E_D/n1xJnw.jpeg",
+        "name": "Autobazar AutoJar",
+        "old_id": 9505,
+        "seo_name": "autobazar-autojar",
+        "tip_logo_publish": false
+      },
+      "price": 69000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:38:05",
+      "source": "import_source",
+      "tachometer": 204673,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "142kW 4x4 Exclus.+TAŽNÉ+NEZTOP",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-05-23T09:47:29",
+      "custom_id": null,
+      "deal_type": "sale_or_lease",
+      "edit_date": "2026-12-03T15:38:05",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 210476372,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qB_B/nCTUX1iX5CNPfpB1z5GseNmE/10ae.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qB_B/nCTUX1iX5BWLrlBXzJGseLyl/0d17.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qB_B/kO7neTVgOQCoja0nOGseNWu/1b9a.jpeg"
+        }
+      ],
+      "images_total_count": 37,
+      "in_operation_date": "2025-10-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Bruntál",
+        "district_id": 60,
+        "district_seo_name": "bruntal",
+        "entity_id": 4508,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Bruntál",
+        "municipality_id": 4508,
+        "municipality_seo_name": "bruntal",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Moravskoslezský kraj",
+        "region_id": 12,
+        "region_seo_name": "moravskoslezsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": "792 01"
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2025-10-01",
+      "model_cb": {
+        "name": "Kodiaq",
+        "seo_name": "kodiaq",
+        "value": 7595
+      },
+      "name": "Škoda Kodiaq, 142kW 4x4 Exclus.+TAŽNÉ+NEZTOP",
+      "old_id": null,
+      "premise": {
+        "external_id": 5334,
+        "id": 584691,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_qE_A/nPYADvcUkmCbUhRB76HjO49r/3def.png",
+        "name": "Auto color Design, s.r.o. - Škoda Plus",
+        "old_id": 5334,
+        "seo_name": "auto-color-design-sro",
+        "tip_logo_publish": false
+      },
+      "price": 1299900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:38:05",
+      "source": "web_source",
+      "tachometer": 100,
+      "topped": true,
+      "user": {
+        "id": 126400713
+      }
+    },
+    {
+      "additional_model_name": "1,2 TCe 96 kW Journey",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:37:53",
+      "custom_id": "21809011-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:38:05",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564847,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzgTIiFZYo/7a91.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzgHIiFZZJ/a7d5.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKDOgIiFZZr/3a4a.jpeg"
+        }
+      ],
+      "images_total_count": 26,
+      "in_operation_date": "2025-03-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hradec Králové",
+        "district_id": 28,
+        "district_seo_name": "hradec-kralove",
+        "entity_id": 28,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Královéhradecký kraj",
+        "region_id": 6,
+        "region_seo_name": "kralovehradecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Dacia",
+        "seo_name": "dacia",
+        "value": 15
+      },
+      "model_cb": {
+        "name": "Duster",
+        "seo_name": "duster",
+        "value": 5751
+      },
+      "name": "Dacia Duster, 1,2 TCe 96 kW Journey",
+      "old_id": null,
+      "premise": {
+        "external_id": 4017,
+        "id": 431843,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_gS_l/bvPTS0.png",
+        "name": "France Car",
+        "old_id": 4017,
+        "seo_name": "france-car",
+        "tip_logo_publish": false
+      },
+      "price": 529000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:37:53",
+      "source": "import_source",
+      "tachometer": 23300,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "B4 DARK PLUS AUT CZ",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:37:41",
+      "custom_id": "07308522-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:38:01",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564844,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDmTIiFZFf/dccf.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbOX2ZEJfIiFZGJ/5517.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDbcIiFZGm/9bd9.jpeg"
+        }
+      ],
+      "images_total_count": 50,
+      "in_operation_date": "2026-06-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Praha-východ",
+        "district_id": 56,
+        "district_seo_name": "praha-vychod",
+        "entity_id": 56,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volvo",
+        "seo_name": "volvo",
+        "value": 106
+      },
+      "model_cb": {
+        "name": "XC40",
+        "seo_name": "xc40",
+        "value": 7808
+      },
+      "name": "Volvo XC40, B4 DARK PLUS AUT CZ",
+      "old_id": null,
+      "premise": {
+        "external_id": 2147,
+        "id": 2415354,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_gV_3/ouRRYL.png",
+        "name": "Cardion Cars Průhonice (Auto Průhonice)",
+        "old_id": 2147,
+        "seo_name": "cardion-cars-pruhonice-volvo-autorizovany-dealer-a-autoservis",
+        "tip_logo_publish": false
+      },
+      "price": 829000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:37:41",
+      "source": "import_source",
+      "tachometer": 7991,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "0,9 TCe Limited 66 kW",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:37:40",
+      "custom_id": "21809010-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:37:52",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564841,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacclIiFZFA/bd29.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NLDIiFZFg/a9e3.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbDhiAqEDlIiFZGG/80ae.jpeg"
+        }
+      ],
+      "images_total_count": 26,
+      "in_operation_date": "2019-04-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hradec Králové",
+        "district_id": 28,
+        "district_seo_name": "hradec-kralove",
+        "entity_id": 28,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Královéhradecký kraj",
+        "region_id": 6,
+        "region_seo_name": "kralovehradecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Renault",
+        "seo_name": "renault",
+        "value": 78
+      },
+      "model_cb": {
+        "name": "Captur",
+        "seo_name": "captur",
+        "value": 6574
+      },
+      "name": "Renault Captur, 0,9 TCe Limited 66 kW",
+      "old_id": null,
+      "premise": {
+        "external_id": 4017,
+        "id": 431843,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_gS_l/bvPTS0.png",
+        "name": "France Car",
+        "old_id": 4017,
+        "seo_name": "france-car",
+        "tip_logo_publish": false
+      },
+      "price": 219000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:37:40",
+      "source": "import_source",
+      "tachometer": 89300,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1,0 TCe ECO-G 67 kW Techno",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:37:29",
+      "custom_id": "21809009-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:37:40",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564835,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDZaIiFYv8/33e0.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDZaIiFYwb/2211.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc1gIiFYw9/fc42.jpeg"
+        }
+      ],
+      "images_total_count": 26,
+      "in_operation_date": "2025-10-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hradec Králové",
+        "district_id": 28,
+        "district_seo_name": "hradec-kralove",
+        "entity_id": 28,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Královéhradecký kraj",
+        "region_id": 6,
+        "region_seo_name": "kralovehradecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Renault",
+        "seo_name": "renault",
+        "value": 78
+      },
+      "model_cb": {
+        "name": "Captur",
+        "seo_name": "captur",
+        "value": 6574
+      },
+      "name": "Renault Captur, 1,0 TCe ECO-G 67 kW Techno",
+      "old_id": null,
+      "premise": {
+        "external_id": 4017,
+        "id": 431843,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_gS_l/bvPTS0.png",
+        "name": "France Car",
+        "old_id": 4017,
+        "seo_name": "france-car",
+        "tip_logo_publish": false
+      },
+      "price": 479000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:37:29",
+      "source": "import_source",
+      "tachometer": 17800,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "CC 2.0 173 kW repase motoru",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-10-14T17:04:42",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:36:56",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211277604,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkBQkMFGTuAIRtDUH/3223.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TDrngKUSIRtDUs/9013.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TCMOiiDnMIRtDVT/6dcc.jpeg"
+        }
+      ],
+      "images_total_count": 14,
+      "in_operation_date": "2019-01-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 3468,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Praha",
+        "municipality_id": 3468,
+        "municipality_seo_name": "praha",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volvo",
+        "seo_name": "volvo",
+        "value": 106
+      },
+      "manufacturing_date": "2019-01-01",
+      "model_cb": {
+        "name": "V90",
+        "seo_name": "v90",
+        "value": 798
+      },
+      "name": "Volvo V90, CC 2.0 173 kW repase motoru",
+      "old_id": null,
+      "premise": null,
+      "price": 544500,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:36:56",
+      "source": "web_source",
+      "tachometer": 230000,
+      "topped": true,
+      "user": {
+        "id": 43249638
+      }
+    },
+    {
+      "additional_model_name": "2.0i 4X4 118kW navi tažné Spor",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-09-07T10:45:28",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:36:31",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "id": 211057575,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qG_C/nQO0xPd86TBSHZcULIMTlLz/4856.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qG_C/nQO0xPd86TBctrNVpIMTlO4/bf43.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qF_A/nOdL4BtPEyD4lWfDuWHtEnc5/d231.jpeg"
+        }
+      ],
+      "images_total_count": 20,
+      "in_operation_date": "2012-06-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Praha-východ",
+        "district_id": 56,
+        "district_seo_name": "praha-vychod",
+        "entity_id": 4222,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Větrušice",
+        "municipality_id": 4222,
+        "municipality_seo_name": "vetrusice",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Mazda",
+        "seo_name": "mazda",
+        "value": 48
+      },
+      "manufacturing_date": "2012-06-01",
+      "model_cb": {
+        "name": "CX-5",
+        "seo_name": "cx-5",
+        "value": 6156
+      },
+      "name": "Mazda CX-5, 2.0i 4X4 118kW navi tažné Spor",
+      "old_id": null,
+      "premise": null,
+      "price": 258000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:36:31",
+      "source": "web_source",
+      "tachometer": 123000,
+      "topped": true,
+      "user": {
+        "id": 8353360
+      }
+    },
+    {
+      "additional_model_name": "Terramar 2.0 TSI 204k DSG 4WD",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:35:40",
+      "custom_id": "2411378",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:35:41",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564832,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZKrIiFV8C/d286.jpeg"
+        }
+      ],
+      "images_total_count": 1,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Cupra",
+        "seo_name": "cupra",
+        "value": 1354
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Terramar",
+        "seo_name": "terramar",
+        "value": 9403
+      },
+      "name": "Cupra Terramar, Terramar 2.0 TSI 204k DSG 4WD",
+      "old_id": null,
+      "premise": {
+        "external_id": 20220,
+        "id": 12916246,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_m3_A/nEEmzB06yzXwtXJ1tw5/288a.png",
+        "name": "AUTO JAROV  nové vozy",
+        "old_id": 9708,
+        "seo_name": "auto-jarov-volkswagen",
+        "tip_logo_publish": false
+      },
+      "price": 919900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:35:40",
+      "source": "import_source",
+      "tachometer": 0,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "Audi a3        s-line",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:03:28",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:36:06",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "id": 211564532,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NKtIiE0hA/9719.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeswIiE0mG/8c87.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbCHI8JDnCIiE0rr/3b9a.jpeg"
+        }
+      ],
+      "images_total_count": 3,
+      "in_operation_date": "2010-01-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 3468,
+        "entity_type": "municipality",
+        "housenumber": "",
+        "municipality": "Praha",
+        "municipality_id": 3468,
+        "municipality_seo_name": "praha",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Audi",
+        "seo_name": "audi",
+        "value": 2
+      },
+      "manufacturing_date": "2010-02-01",
+      "model_cb": {
+        "name": "A3",
+        "seo_name": "a3",
+        "value": 13
+      },
+      "name": "Audi A3, Audi a3        s-line",
+      "old_id": null,
+      "premise": null,
+      "price": 129000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:35:04",
+      "source": "web_source",
+      "tachometer": 195000,
+      "topped": false,
+      "user": {
+        "id": 95191851
+      }
+    },
+    {
+      "additional_model_name": "Bez DPF, rádio Sony, 2x Alu",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-11-05T12:47:17",
+      "custom_id": null,
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:35:03",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "id": 211399542,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/nQO0xPd86TBctrNJgV4IRoL0W/aa5d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdkCJCefD31dIRoLnh/8aca.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_A/kb4JgeTdk3RI9DXSHIRoLvM/3294.jpeg"
+        }
+      ],
+      "images_total_count": 18,
+      "in_operation_date": "2009-03-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Plzeň-město",
+        "district_id": 12,
+        "district_seo_name": "plzen-mesto",
+        "entity_id": 12,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Plzeňský kraj",
+        "region_id": 2,
+        "region_seo_name": "plzensky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Ford",
+        "seo_name": "ford",
+        "value": 24
+      },
+      "manufacturing_date": "2008-09-01",
+      "model_cb": {
+        "name": "C-MAX",
+        "seo_name": "c-max",
+        "value": 1281
+      },
+      "name": "Ford C-MAX, Bez DPF, rádio Sony, 2x Alu",
+      "old_id": null,
+      "premise": null,
+      "price": 40000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:35:03",
+      "source": "web_source",
+      "tachometer": 297145,
+      "topped": false,
+      "user": {
+        "id": 16000013
+      }
+    },
+    {
+      "additional_model_name": "Selection 1.0 MPI 59kW",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:34:43",
+      "custom_id": "19BA002377",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:34:56",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564823,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbDhiAqEWlIiFUeD/a31e.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacGIIiFUet/29ff.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDiZIiFUfU/82a9.jpeg"
+        }
+      ],
+      "images_total_count": 23,
+      "in_operation_date": "2024-08-07",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hradec Králové",
+        "district_id": 28,
+        "district_seo_name": "hradec-kralove",
+        "entity_id": 28,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Královéhradecký kraj",
+        "region_id": 6,
+        "region_seo_name": "kralovehradecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2024-01-01",
+      "model_cb": {
+        "name": "Fabia",
+        "seo_name": "fabia",
+        "value": 707
+      },
+      "name": "Škoda Fabia, Selection 1.0 MPI 59kW",
+      "old_id": null,
+      "premise": {
+        "external_id": 6009,
+        "id": 2592119,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_1/7iHel.png",
+        "name": "Porsche Hradec Králové",
+        "old_id": 6009,
+        "seo_name": "porsche-hradec-kralove",
+        "tip_logo_publish": false
+      },
+      "price": 299000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:34:43",
+      "source": "import_source",
+      "tachometer": 49120,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "Sportline 1,5 TSI 110 kW 7-stu",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:34:36",
+      "custom_id": "86PR001397",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:34:51",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564820,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDY0IiFUTD/b740.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBIlIiFUT1/0312.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbR3kcD7cIiFUU8/4d9f.jpeg"
+        }
+      ],
+      "images_total_count": 25,
+      "in_operation_date": "2026-10-15",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Karoq",
+        "seo_name": "karoq",
+        "value": 7665
+      },
+      "name": "Škoda Karoq, Sportline 1,5 TSI 110 kW 7-stu",
+      "old_id": null,
+      "premise": {
+        "external_id": 212,
+        "id": 363852,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_G_I/iBQ75v.jpeg",
+        "name": "Porsche Praha Prosek",
+        "old_id": 212,
+        "seo_name": "porsche-praha-prosek",
+        "tip_logo_publish": false
+      },
+      "price": 808500,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:34:36",
+      "source": "import_source",
+      "tachometer": 5,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2,0TDI DSG LED TAŽNÉ STYLE +",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:33:27",
+      "custom_id": "19337218-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:33:51",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "home_delivery": false,
+      "id": 211564814,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbOX2ZEI0IiFSfw/09f9.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbR3kcD6IIiFSga/de13.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJI0IiFShA/2f73.jpeg"
+        }
+      ],
+      "images_total_count": 50,
+      "in_operation_date": "2022-06-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Znojmo",
+        "district_id": 77,
+        "district_seo_name": "znojmo",
+        "entity_id": 77,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Jihomoravský kraj",
+        "region_id": 14,
+        "region_seo_name": "jihomoravsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "model_cb": {
+        "name": "Octavia",
+        "seo_name": "octavia",
+        "value": 705
+      },
+      "name": "Škoda Octavia, 2,0TDI DSG LED TAŽNÉ STYLE +",
+      "old_id": null,
+      "premise": {
+        "external_id": 3197,
+        "id": 737857,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_H_B/bAoLFn.png",
+        "name": "Autocentrum Cars Trade M&M",
+        "old_id": 3197,
+        "seo_name": "autocentrum-cars-trade-mm",
+        "tip_logo_publish": false
+      },
+      "price": 368000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:33:27",
+      "source": "import_source",
+      "tachometer": 133688,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2,0 Skyactiv-G, 121KW AT.LED,N",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:33:16",
+      "custom_id": "E506",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:34:11",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564811,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDmnIiFSNM/d239.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiC05IiFSP4/627d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbR3kcD4fIiFSSW/bf7f.jpeg"
+        }
+      ],
+      "images_total_count": 50,
+      "in_operation_date": "2023-04-05",
+      "is_cebia_smart_code_url_verified": true,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Plzeň-jih",
+        "district_id": 13,
+        "district_seo_name": "plzen-jih",
+        "entity_id": 13,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Plzeňský kraj",
+        "region_id": 2,
+        "region_seo_name": "plzensky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Mazda",
+        "seo_name": "mazda",
+        "value": 48
+      },
+      "manufacturing_date": "2023-01-01",
+      "model_cb": {
+        "name": "6",
+        "seo_name": "6",
+        "value": 404
+      },
+      "name": "Mazda 6, 2,0 Skyactiv-G, 121KW AT.LED,N",
+      "old_id": null,
+      "premise": {
+        "external_id": 152,
+        "id": 201153,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_H_B/EeQCH4.png",
+        "name": "Auto Krs",
+        "old_id": 152,
+        "seo_name": "autobazar-auto-krs",
+        "tip_logo_publish": false
+      },
+      "price": 548000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:33:16",
+      "source": "import_source",
+      "tachometer": 107700,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.2i 61kw",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-11-23T15:54:47",
+      "custom_id": "2880105",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:32:38",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211501398,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TB49GnDtpqIcPTNZ/ce26.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TBVyhhFUqMIcPTN6/bdaa.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qH_B/nQO0xPd86TBVyhhFUpMIcPTOk/93e7.jpeg"
+        }
+      ],
+      "images_total_count": 24,
+      "in_operation_date": "2019-08-22",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Opel",
+        "seo_name": "opel",
+        "value": 67
+      },
+      "manufacturing_date": "2019-01-01",
+      "model_cb": {
+        "name": "Crossland",
+        "seo_name": "crossland",
+        "value": 8809
+      },
+      "name": "Opel Crossland, 1.2i 61kw",
+      "old_id": null,
+      "premise": {
+        "external_id": 187,
+        "id": 205114,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kPX8laQTIiB2HxaX41tt7/52cc.png",
+        "name": "AUTO JAROV",
+        "old_id": 187,
+        "seo_name": "auto-jarov",
+        "tip_logo_publish": false
+      },
+      "price": 154000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:32:38",
+      "source": "import_source",
+      "tachometer": 45666,
+      "topped": true,
+      "user": null
+    },
+    {
+      "additional_model_name": "2,0 TDCi 96kw 9míst Tažné",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:32:21",
+      "custom_id": "K293/26",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:33:28",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564796,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc1gIiFQ70/bbcd.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc0lIiFRAp/5e35.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacGLIiFRDv/b251.jpeg"
+        }
+      ],
+      "images_total_count": 37,
+      "in_operation_date": "2017-01-27",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Žďár nad Sázavou",
+        "district_id": 70,
+        "district_seo_name": "zdar-nad-sazavou",
+        "entity_id": 70,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Kraj Vysočina",
+        "region_id": 13,
+        "region_seo_name": "kraj-vysocina",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Ford",
+        "seo_name": "ford",
+        "value": 24
+      },
+      "manufacturing_date": "2017-01-01",
+      "model_cb": {
+        "name": "Transit Custom",
+        "seo_name": "transit-custom",
+        "value": 8457
+      },
+      "name": "Ford Transit Custom, 2,0 TDCi 96kw 9míst Tažné",
+      "old_id": null,
+      "premise": {
+        "external_id": 755,
+        "id": 13158519,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_F_G/k1lCeX.png",
+        "name": "NVcars.cz",
+        "old_id": 755,
+        "seo_name": "nvcarscz",
+        "tip_logo_publish": false
+      },
+      "price": 340000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:32:21",
+      "source": "import_source",
+      "tachometer": 194292,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2,0 TDCi EcoBlue 96kW Titanium",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:31:28",
+      "custom_id": "K292/26",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:32:20",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564793,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XC1eTiDbcIiFPaQ/62b9.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbBf5YoDYHIiFPc9/2250.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBXPVc0RIiFPgM/d77f.jpeg"
+        }
+      ],
+      "images_total_count": 31,
+      "in_operation_date": "2020-10-13",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Žďár nad Sázavou",
+        "district_id": 70,
+        "district_seo_name": "zdar-nad-sazavou",
+        "entity_id": 70,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Kraj Vysočina",
+        "region_id": 13,
+        "region_seo_name": "kraj-vysocina",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Ford",
+        "seo_name": "ford",
+        "value": 24
+      },
+      "manufacturing_date": "2020-01-01",
+      "model_cb": {
+        "name": "Transit Custom",
+        "seo_name": "transit-custom",
+        "value": 8457
+      },
+      "name": "Ford Transit Custom, 2,0 TDCi EcoBlue 96kW Titanium",
+      "old_id": null,
+      "premise": {
+        "external_id": 755,
+        "id": 13158519,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_F_G/k1lCeX.png",
+        "name": "NVcars.cz",
+        "old_id": 755,
+        "seo_name": "nvcarscz",
+        "tip_logo_publish": false
+      },
+      "price": 390000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:31:28",
+      "source": "import_source",
+      "tachometer": 207663,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "STYLE 1,5TSI 110kW DSG/ MATRIX",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-08-28T16:22:12",
+      "custom_id": "2879525",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:31:06",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211011591,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_C/nPYADvcUkmDOhBEBkoHnWgDN/47b0.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_C/nPYADvcUkmBFAg3BHDHnWgDz/e36e.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qE_C/nPYADvcUkmBcG9PvTHnWgEZ/a6a9.jpeg"
+        }
+      ],
+      "images_total_count": 24,
+      "in_operation_date": "2024-01-23",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2023-01-01",
+      "model_cb": {
+        "name": "Octavia",
+        "seo_name": "octavia",
+        "value": 705
+      },
+      "name": "Škoda Octavia, STYLE 1,5TSI 110kW DSG/ MATRIX",
+      "old_id": null,
+      "premise": {
+        "external_id": 187,
+        "id": 205114,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kPX8laQTIiB2HxaX41tt7/52cc.png",
+        "name": "AUTO JAROV",
+        "old_id": 187,
+        "seo_name": "auto-jarov",
+        "tip_logo_publish": false
+      },
+      "price": 519900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:30:59",
+      "source": "import_source",
+      "tachometer": 47027,
+      "topped": true,
+      "user": null
+    },
+    {
+      "additional_model_name": "LONG GT DIESEL 130 AUT",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:30:56",
+      "custom_id": "00198147-EBM",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:31:00",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564784,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbCHI8JDpSIiFOjQ/c20d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cKcIiFOjx/142f.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cKwIiFOkK/0484.jpeg"
+        }
+      ],
+      "images_total_count": 9,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Ostrava-město",
+        "district_id": 65,
+        "district_seo_name": "ostrava-mesto",
+        "entity_id": 65,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Moravskoslezský kraj",
+        "region_id": 12,
+        "region_seo_name": "moravskoslezsky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Peugeot",
+        "seo_name": "peugeot",
+        "value": 70
+      },
+      "manufacturing_date": "2026-01-01",
+      "model_cb": {
+        "name": "Rifter",
+        "seo_name": "rifter",
+        "value": 8065
+      },
+      "name": "Peugeot Rifter, LONG GT DIESEL 130 AUT",
+      "old_id": null,
+      "premise": {
+        "external_id": 1620,
+        "id": 271266,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_oV_A/kQOIvbF2D1CgWWKxaB9sIR6/a4d3.png",
+        "name": "Auto Tichý s.r.o.",
+        "old_id": 1620,
+        "seo_name": "auto-tichy-sro",
+        "tip_logo_publish": true
+      },
+      "price": 820000,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:30:56",
+      "source": "import_source",
+      "tachometer": 1,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "VŮZ SPECIÁLNÍHO URČENÍ - N1",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:30:02",
+      "custom_id": "soft67042",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:30:11",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564775,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XCEr2aDiZIiFNJh/dac7.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbTB9PEoiIiFNKq/d394.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapDoIoZKrIiFNLR/c16e.jpeg"
+        }
+      ],
+      "images_total_count": 15,
+      "in_operation_date": "2016-12-01",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Liberec",
+        "district_id": 22,
+        "district_seo_name": "liberec",
+        "entity_id": 22,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Liberecký kraj",
+        "region_id": 5,
+        "region_seo_name": "liberecky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Ford",
+        "seo_name": "ford",
+        "value": 24
+      },
+      "manufacturing_date": "2016-01-01",
+      "model_cb": {
+        "name": "Transit",
+        "seo_name": "transit",
+        "value": 6447
+      },
+      "name": "Ford Transit, VŮZ SPECIÁLNÍHO URČENÍ - N1",
+      "old_id": null,
+      "premise": {
+        "external_id": 69472,
+        "id": 13814552,
+        "logo": null,
+        "name": "Autobazar pod mostem",
+        "old_id": null,
+        "seo_name": "autobazar-pod-mostem",
+        "tip_logo_publish": false
+      },
+      "price": 259900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:30:02",
+      "source": "import_source",
+      "tachometer": 291901,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.0i, ČR, X-play, manual",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:29:39",
+      "custom_id": "5936",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:46",
+      "fuel_cb": {
+        "name": "Benzín",
+        "seo_name": "benzin",
+        "value": 1
+      },
+      "gearbox_cb": {
+        "name": "Manuální",
+        "seo_name": "manualni",
+        "value": 1
+      },
+      "home_delivery": false,
+      "id": 211564772,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NLXIiFMij/baf2.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCFb0NKJIiFMjC/086c.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbCHI8JDo8IiFMjf/32c1.jpeg"
+        }
+      ],
+      "images_total_count": 16,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2015-01-01",
+      "model_cb": {
+        "name": "Aygo",
+        "seo_name": "aygo",
+        "value": 1202
+      },
+      "name": "Toyota Aygo, 1.0i, ČR, X-play, manual",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 159900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:29:39",
+      "source": "import_source",
+      "tachometer": 56465,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "COMBI STYLE 2,0 TDI DSG/ TAŽNÉ",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-09-14T13:45:12",
+      "custom_id": "2879527",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:34",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211100346,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRDgcHsB9jHxO1Nd/700f.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKRZSJdWnHxO1OU/4386.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qF_B/k0OqwCKREBG8FBlxHxO1PN/a69e.jpeg"
+        }
+      ],
+      "images_total_count": 23,
+      "in_operation_date": "2023-10-10",
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Hlavní město Praha",
+        "district_id": 47,
+        "district_seo_name": "hlavni-mesto-praha",
+        "entity_id": 47,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Hlavní město Praha",
+        "region_id": 10,
+        "region_seo_name": "hlavni-mesto-praha",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Škoda",
+        "seo_name": "skoda",
+        "value": 93
+      },
+      "manufacturing_date": "2023-01-01",
+      "model_cb": {
+        "name": "Superb",
+        "seo_name": "superb",
+        "value": 708
+      },
+      "name": "Škoda Superb, COMBI STYLE 2,0 TDI DSG/ TAŽNÉ",
+      "old_id": null,
+      "premise": {
+        "external_id": 187,
+        "id": 205114,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_m3_A/kPX8laQTIiB2HxaX41tt7/52cc.png",
+        "name": "AUTO JAROV",
+        "old_id": 187,
+        "seo_name": "auto-jarov",
+        "tip_logo_publish": false
+      },
+      "price": 609900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:29:34",
+      "source": "import_source",
+      "tachometer": 51964,
+      "topped": true,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.8HEV, ČR, GR Sport, DPH",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:29:30",
+      "custom_id": "5938",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:38",
+      "fuel_cb": {
+        "name": "Hybridní",
+        "seo_name": "hybridni",
+        "value": 5
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564766,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBWL8cKwIiFMUp/53c0.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbR3kcD5hIiFMVF/16c5.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbTB9PEomIiFMWB/0199.jpeg"
+        }
+      ],
+      "images_total_count": 22,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2024-01-01",
+      "model_cb": {
+        "name": "Corolla",
+        "seo_name": "corolla",
+        "value": 730
+      },
+      "name": "Toyota Corolla, 1.8HEV, ČR, GR Sport, DPH",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 579900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:29:30",
+      "source": "import_source",
+      "tachometer": 41214,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.5HEV, ČR-1m, Selection, DPH",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:29:16",
+      "custom_id": "5939",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:29",
+      "fuel_cb": {
+        "name": "Hybridní",
+        "seo_name": "hybridni",
+        "value": 5
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564763,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKDPWIiFL8W/9926.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGeBIlIiFL9U/435f.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapCmDUJKcIiFMAU/5ed5.jpeg"
+        }
+      ],
+      "images_total_count": 28,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2024-01-01",
+      "model_cb": {
+        "name": "Rav4",
+        "seo_name": "rav4",
+        "value": 1527
+      },
+      "name": "Toyota Rav4, 2.5HEV, ČR-1m, Selection, DPH",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 819900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:29:16",
+      "source": "import_source",
+      "tachometer": 53780,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "1.5HEV 130, ČR, Executive, DPH",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:29:08",
+      "custom_id": "5935",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:16",
+      "fuel_cb": {
+        "name": "Hybridní",
+        "seo_name": "hybridni",
+        "value": 5
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564754,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9XBJJGe6JIiFLvE/f07d.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzd5IiFLwK/ecc8.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbDhiAqEXDIiFLwm/07d9.jpeg"
+        }
+      ],
+      "images_total_count": 22,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2024-01-01",
+      "model_cb": {
+        "name": "Yaris Cross",
+        "seo_name": "yaris-cross",
+        "value": 8943
+      },
+      "name": "Toyota Yaris Cross, 1.5HEV 130, ČR, Executive, DPH",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 564900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:29:08",
+      "source": "import_source",
+      "tachometer": 28762,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.8D, ČR, Invincible, záruka",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:28:57",
+      "custom_id": "846",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:29:08",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564751,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbTB9PEoyIiFLdM/8ff4.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapQVacclIiFLdr/042e.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9X4WaKDQEIiFLeS/309b.jpeg"
+        }
+      ],
+      "images_total_count": 23,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Toyota",
+        "seo_name": "toyota",
+        "value": 99
+      },
+      "manufacturing_date": "2023-01-01",
+      "model_cb": {
+        "name": "Hilux",
+        "seo_name": "hilux",
+        "value": 6559
+      },
+      "name": "Toyota Hilux, 2.8D, ČR, Invincible, záruka",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 939900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:28:57",
+      "source": "import_source",
+      "tachometer": 113116,
+      "topped": false,
+      "user": null
+    },
+    {
+      "additional_model_name": "2.0TDi, DSG, 9 míst, DPH",
+      "category": {
+        "id": 838,
+        "name": "Osobní",
+        "seo_name": "osobni"
+      },
+      "create_date": "2026-12-03T15:28:48",
+      "custom_id": "5940",
+      "deal_type": "sale",
+      "edit_date": "2026-12-03T15:28:57",
+      "fuel_cb": {
+        "name": "Nafta",
+        "seo_name": "nafta",
+        "value": 2
+      },
+      "gearbox_cb": {
+        "name": "Automatická",
+        "seo_name": "automaticka",
+        "value": 3
+      },
+      "home_delivery": false,
+      "id": 211564748,
+      "images": [
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/nPxs6RApFbOX2ZEIfIiFLNp/7157.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/kcJT5HGapBZlqzgHIiFLOF/b68e.jpeg"
+        },
+        {
+          "url": "//d19-a.sdn.cz/d_19/c_img_qI_A/oPvYHKMQ9Xv5GIDkRIiFLOi/abbc.jpeg"
+        }
+      ],
+      "images_total_count": 21,
+      "is_cebia_smart_code_url_verified": false,
+      "locality": {
+        "address": "",
+        "address_id": 0,
+        "citypart": "",
+        "country_id": 112,
+        "district": "Příbram",
+        "district_id": 58,
+        "district_seo_name": "pribram",
+        "entity_id": 58,
+        "entity_type": "district",
+        "housenumber": "",
+        "municipality": "",
+        "municipality_id": 0,
+        "municipality_seo_name": "",
+        "quarter": "",
+        "quarter_id": 0,
+        "region": "Středočeský kraj",
+        "region_id": 11,
+        "region_seo_name": "stredocesky-kraj",
+        "source": "regionserver",
+        "street": "",
+        "street_id": 0,
+        "streetnumber": "",
+        "ward": "",
+        "ward_id": 0,
+        "zip": ""
+      },
+      "manufacturer_cb": {
+        "name": "Volkswagen",
+        "seo_name": "volkswagen",
+        "value": 103
+      },
+      "manufacturing_date": "2020-01-01",
+      "model_cb": {
+        "name": "Transporter",
+        "seo_name": "transporter",
+        "value": 6311
+      },
+      "name": "Volkswagen Transporter, 2.0TDi, DSG, 9 míst, DPH",
+      "old_id": null,
+      "premise": {
+        "external_id": 9810,
+        "id": 13233004,
+        "logo": "https://d48-a.sdn.cz/d_48/c_img_QJ_v/dsGBv4O.png",
+        "name": "Toyota Dolák Příbram",
+        "old_id": 9810,
+        "seo_name": "toyota-dolak-pribram",
+        "tip_logo_publish": false
+      },
+      "price": 549900,
+      "price_by_agreement": false,
+      "sorting_date": "2026-12-03T15:28:48",
+      "source": "import_source",
+      "tachometer": 137332,
+      "topped": false,
+      "user": null
+    }
+  ],
+  "status_code": 200,
+  "status_message": "OK",
+  "warnings": {
+
+  }
+}
