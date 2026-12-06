@@ -82,7 +82,7 @@ async function ebayGet(path) {
 // Väčšia verzia obrázka (eBay URL obsahuje veľkosť, napr. s-l225 → s-l1600)
 const bigImage = (url) => (url || "").replace(/s-l\d+\./, "s-l1600.");
 
-async function search(category, tier) {
+async function searchRaw(category, tier) {
   const cat = CATEGORIES[category];
   if (!cat || !cat.tiers[tier]) {
     const err = new Error("Neznáma kategória alebo úroveň.");
@@ -103,10 +103,31 @@ async function search(category, tier) {
     params.set("offset", "0");
     data = await ebayGet(`/buy/browse/v1/item_summary/search?${params}`);
   }
-  const ids = (data.itemSummaries || [])
-    .filter((i) => i.image?.imageUrl) // len inzeráty s fotkou
-    .map((i) => i.itemId);
-  return { ids, range: [min, max], currency: CURRENCY };
+  const items = (data.itemSummaries || []).filter((i) => i.image?.imageUrl && Number(i.price?.value) > 0); // len inzeráty s fotkou a cenou
+  return { items, range: [min, max] };
+}
+
+// action=search: iba ID inzerátov (detail si frontend dotiahne cez action=item)
+async function search(category, tier) {
+  const { items, range } = await searchRaw(category, tier);
+  return { ids: items.map((i) => i.itemId), range, currency: CURRENCY };
+}
+
+// action=list: hneď zoznam položiek s názvom, cenou a fotkou
+async function list(category, tier) {
+  const { items, range } = await searchRaw(category, tier);
+  return {
+    range,
+    currency: CURRENCY,
+    items: items.map((i) => ({
+      id: i.itemId,
+      title: i.title,
+      price: Number(i.price.value),
+      currency: i.price.currency || CURRENCY,
+      image: bigImage(i.image.imageUrl),
+      url: i.itemWebUrl,
+    })),
+  };
 }
 
 async function item(id) {
@@ -142,6 +163,7 @@ export default async (req) => {
     const action = url.searchParams.get("action");
     let body;
     if (action === "search") body = await search(url.searchParams.get("category"), url.searchParams.get("tier"));
+    else if (action === "list") body = await list(url.searchParams.get("category"), url.searchParams.get("tier"));
     else if (action === "item") body = await item(url.searchParams.get("id"));
     else throw Object.assign(new Error("Neznáma akcia."), { status: 400 });
     return Response.json(body, { headers: { "Cache-Control": "no-store" } });

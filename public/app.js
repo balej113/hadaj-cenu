@@ -173,7 +173,7 @@ async function loadEbayItem() {
       if (candidate.images.length && candidate.price > 0) return candidate;
     }
   } catch (e) {
-    if (e.status === 503) throw new Error("Hodinky a Čokoľvek sa zapnú, keď ti eBay schváli prístup a pridáš kľúče do Netlify. Zatiaľ si zahraj Autá.");
+    if (e.status === 503) throw new Error("Chýbajú eBay kľúče. Pridaj EBAY_CLIENT_ID a EBAY_CLIENT_SECRET v Netlify a spusti nový deploy.");
     throw e;
   }
   throw new Error("Nepodarilo sa načítať inzerát.");
