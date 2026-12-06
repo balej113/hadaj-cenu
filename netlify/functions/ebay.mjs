@@ -36,8 +36,8 @@ let tokenExpires = 0;
 
 async function getToken() {
   if (cachedToken && Date.now() < tokenExpires) return cachedToken;
-  const id = process.env.EBAY_CLIENT_ID;
-  const secret = process.env.EBAY_CLIENT_SECRET;
+  const id = (process.env.EBAY_CLIENT_ID || "").trim();
+  const secret = (process.env.EBAY_CLIENT_SECRET || "").trim();
   if (!id || !secret) {
     const err = new Error("Chýbajú eBay kľúče. Nastav EBAY_CLIENT_ID a EBAY_CLIENT_SECRET v Netlify (Site configuration → Environment variables).");
     err.status = 503;
@@ -52,7 +52,9 @@ async function getToken() {
     body: "grant_type=client_credentials&scope=" + encodeURIComponent("https://api.ebay.com/oauth/api_scope"),
   });
   if (!res.ok) {
-    const err = new Error("eBay odmietol prihlásenie – skontroluj kľúče (" + res.status + ").");
+    const detail = await res.json().catch(() => ({}));
+    const hint = id.includes("-SBX-") ? " Kľúč je zo SANDBOXU, treba Production kľúče." : id.includes("-PRD-") ? "" : " ID nevyzerá ako Production App ID (má obsahovať „-PRD-“).";
+    const err = new Error(`eBay odmietol prihlásenie (${res.status}: ${detail.error_description || detail.error || "bez detailu"}).${hint}`);
     err.status = 502;
     throw err;
   }
