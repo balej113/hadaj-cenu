@@ -132,6 +132,77 @@ async function list(category, tier) {
   };
 }
 
+
+// ---- Preklad do slovenčiny ----
+// Názvy a bežné hodnoty parametrov prekladá slovník, názov a popis inzerátu bezplatné API MyMemory (de → sk).
+const NAMES = {
+  Marke: "Značka", Modell: "Model", Referenznummer: "Referenčné číslo", Gehäusematerial: "Materiál puzdra",
+  Gehäusegröße: "Veľkosť puzdra", Wasserdichtigkeit: "Vodotesnosť", Uhrwerk: "Strojček", Zifferblattfarbe: "Farba ciferníka",
+  Armbandmaterial: "Materiál remienka", Armbandfarbe: "Farba remienka", Herstellungsjahr: "Rok výroby", Abteilung: "Určenie",
+  Produktart: "Typ produktu", "Mit Original-Box/Originalverpackung": "S originálnou škatuľou", "Mit Original-Papieren": "S originálnymi papiermi",
+  Anzeige: "Zobrazenie", Zustand: "Stav", Farbe: "Farba", Material: "Materiál", Größe: "Veľkosť", Stil: "Štýl", Motiv: "Motív",
+  Thema: "Téma", Ausführung: "Prevedenie", Zimmer: "Miestnosť", Herstellungsland: "Krajina výroby", Herstellerland: "Krajina výroby",
+  "Herstellungsland und -region": "Krajina výroby", Gewicht: "Hmotnosť", Länge: "Dĺžka", Breite: "Šírka", Höhe: "Výška",
+  Typ: "Typ", Muster: "Vzor", Form: "Tvar", Besonderheiten: "Zvláštnosti", Funktionen: "Funkcie", Zubehör: "Príslušenstvo",
+  Kollektion: "Kolekcia", Serie: "Séria", Hersteller: "Výrobca", Gehäuseform: "Tvar puzdra", Glas: "Sklo", Verschluss: "Zapínanie",
+  Kompatibilität: "Kompatibilita", Speicherkapazität: "Kapacita pamäte", Betriebssystem: "Operačný systém", Konnektivität: "Pripojenie",
+  Bildschirmgröße: "Veľkosť displeja", Netzbetreiber: "Operátor", Land: "Krajina", Jahr: "Rok", Sprache: "Jazyk", Format: "Formát",
+  Autor: "Autor", Künstler: "Umelec", Epoche: "Obdobie", Zeitraum: "Obdobie", Verpackung: "Balenie", Anzahl: "Počet",
+  Geschlecht: "Pohlavie", Saison: "Sezóna", Obermaterial: "Vrchný materiál", Schuhgröße: "Veľkosť obuvi", Kleidergröße: "Veľkosť oblečenia",
+};
+const VALUES = {
+  Ja: "Áno", Nein: "Nie", Neu: "Nový", Gebraucht: "Použitý", "Neu mit Karton und Unterlagen": "Nový, s krabicou a dokladmi",
+  "Neu mit Etikett": "Nový s visačkou", "Neu ohne Etikett": "Nový bez visačky", "Neu mit Fehlern": "Nový s chybami", "Neu ohne Karton": "Nový bez krabice",
+  "Neuwertig": "Ako nový", "Sehr gut": "Veľmi dobrý", Gut: "Dobrý", Akzeptabel: "Prijateľný", "Defekt": "Pokazený", "Für Ersatzteile / nicht funktionsfähig": "Na náhradné diely / nefunkčný",
+  Generalüberholt: "Repasovaný", "Vom Verkäufer generalüberholt": "Repasovaný predajcom", "Zertifiziert - Generalüberholt": "Certifikovaný repas",
+  Edelstahl: "Nehrdzavejúca oceľ", Stahl: "Oceľ", Gold: "Zlato", Silber: "Striebro", Titan: "Titán", Keramik: "Keramika", Kunststoff: "Plast",
+  Leder: "Koža", Gummi: "Guma", Kautschuk: "Kaučuk", Metall: "Kov", Holz: "Drevo", Glas: "Sklo", Baumwolle: "Bavlna", Leinwand: "Plátno",
+  Acrylglas: "Akrylové sklo", Aluminium: "Hliník", Porzellan: "Porcelán", Papier: "Papier", Stoff: "Látka", Textil: "Textil",
+  Mechanisch: "Mechanický", "Mechanisch (Automatischer Aufzug)": "Mechanický (automatický naťah)", "Mechanisch (Handaufzug)": "Mechanický (ručný naťah)",
+  Automatik: "Automatický", Quarz: "Quartz", Handaufzug: "Ručný naťah", Analog: "Analógový", Digital: "Digitálny",
+  Schwarz: "Čierna", Weiß: "Biela", Rot: "Červená", Blau: "Modrá", Grün: "Zelená", Gelb: "Žltá", Grau: "Sivá", Braun: "Hnedá", Orange: "Oranžová",
+  Rosa: "Ružová", Lila: "Fialová", Silberfarben: "Strieborná", Goldfarben: "Zlatá", Beige: "Béžová", Mehrfarbig: "Viacfarebná", Türkis: "Tyrkysová",
+  Armbanduhr: "Náramkové hodinky", Armbanduhren: "Náramkové hodinky", Wandbild: "Obraz na stenu", "Unisex Erwachsene": "Unisex dospelí",
+  Herren: "Muži", Damen: "Ženy", Kinder: "Deti", Erwachsene: "Dospelí", Jungen: "Chlapci", Mädchen: "Dievčatá", Baby: "Bábätká", Jugendliche: "Mládež",
+  Deutschland: "Nemecko", China: "Čína", Japan: "Japonsko", Schweiz: "Švajčiarsko", Italien: "Taliansko", Frankreich: "Francúzsko",
+  "Art déco": "Art deco", Modern: "Moderný", Vintage: "Vintage", Klassisch: "Klasický", Antik: "Antický", Retro: "Retro",
+  Wohnzimmer: "Obývačka", Schlafzimmer: "Spálňa", Küche: "Kuchyňa", Badezimmer: "Kúpeľňa", Büro: "Kancelária", Flur: "Chodba",
+  Kunst: "Umenie", "Deko Bilder": "Dekoratívne obrazy", Keine: "Žiadne", Unbekannt: "Neznáme", "Nicht zutreffend": "Neuvedené",
+};
+const UNITS = [[/\bStück\b/g, "ks"], [/\bJahre\b/g, "rokov"], [/\bJahr\b/g, "rok"], [/\bMonate\b/g, "mesiacov"]];
+
+const cache = new Map();
+async function mt(text) {
+  const t = (text || "").trim();
+  if (!t) return t;
+  if (cache.has(t)) return cache.get(t);
+  let out = t;
+  try {
+    const email = process.env.EBAY_TRANSLATE_EMAIL ? "&de=" + encodeURIComponent(process.env.EBAY_TRANSLATE_EMAIL) : "";
+    const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(t.slice(0, 480))}&langpair=de|sk${email}`, { signal: AbortSignal.timeout(4000) });
+    const data = await res.json();
+    const r = data?.responseData?.translatedText;
+    if (res.ok && r && data.responseStatus === 200 && !/MYMEMORY WARNING|QUERY LENGTH/i.test(r)) out = r;
+  } catch { /* nechá sa pôvodný text */ }
+  cache.set(t, out);
+  return out;
+}
+const decode = (s) => s.replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+// Opis skrátime na celé vety (do ~450 znakov) a preložíme
+async function translateDesc(text) {
+  if (!text) return text;
+  const clean = text.replace(/\s+/g, " ").trim();
+  let cut = clean.slice(0, 450);
+  if (clean.length > 450) cut = cut.slice(0, Math.max(cut.lastIndexOf(". ") + 1, 200)) || cut;
+  return decode(await mt(cut));
+}
+function translateValue(v) {
+  const parts = String(v).split(/\s*,\s*/);
+  const shown = parts.slice(0, 5).map((p) => VALUES[p] ?? UNITS.reduce((x, [re, to]) => x.replace(re, to), p));
+  return shown.join(", ") + (parts.length > 5 ? "…" : "");
+}
+const translateAspects = (aspects) => aspects.map((a) => ({ name: NAMES[a.name] ?? a.name, value: translateValue(a.value) }));
+
 async function item(id) {
   if (!/^[\w|.-]+$/.test(id || "")) {
     const err = new Error("Neplatné ID inzerátu.");
@@ -146,13 +217,13 @@ async function item(id) {
   const loc = d.itemLocation || {};
   return {
     id: d.itemId,
-    title: d.title,
+    title: decode(await mt(d.title)),
     price: Number(d.price?.value),
     currency: d.price?.currency || CURRENCY,
-    condition: d.condition || null,
+    condition: d.condition ? (VALUES[d.condition] ?? d.condition) : null,
     brand: d.brand || null,
-    shortDescription: d.shortDescription || null,
-    aspects: (d.localizedAspects || []).map((a) => ({ name: a.name, value: a.value })).slice(0, 24),
+    shortDescription: (await translateDesc(d.shortDescription)) || null,
+    aspects: translateAspects((d.localizedAspects || []).map((a) => ({ name: a.name, value: a.value })).slice(0, 24)),
     location: [loc.city, loc.postalCode, loc.country].filter(Boolean).join(", ") || null,
     images,
     url: d.itemWebUrl,
