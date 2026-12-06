@@ -245,12 +245,15 @@ function renderItem() {
 
   const dl = $("aspects");
   dl.replaceChildren();
+  dl.classList.add("cards");
   for (const a of it.aspects) {
+    const box = document.createElement("div");
     const dt = document.createElement("dt");
     const dd = document.createElement("dd");
     dt.textContent = a.name;
     dd.textContent = a.value;
-    dl.append(dt, dd);
+    box.append(dt, dd);
+    dl.append(box);
   }
   dl.hidden = !it.aspects.length;
   $("desc").textContent = it.shortDescription || "";

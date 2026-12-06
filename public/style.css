@@ -206,3 +206,58 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px
 }
 
 .more { margin-top: 18px; }
+
+
+/* ===== Vylepšený vzhľad hry (v2) ===== */
+body {
+  background:
+    radial-gradient(900px 420px at 88% -80px, rgba(45, 75, 255, .14), transparent 70%),
+    radial-gradient(700px 380px at -5% 120px, rgba(255, 210, 63, .30), transparent 70%),
+    var(--paper);
+  background-attachment: fixed;
+}
+.top { position: sticky; top: 0; z-index: 5; background: rgba(241, 243, 247, .82); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid rgba(16, 22, 47, .06); padding-block: 12px; }
+.scorebox { box-shadow: 0 4px 14px rgba(16, 22, 47, .08); }
+#screenGame { max-width: 1280px; }
+
+.listing { grid-template-columns: minmax(0, 1.28fr) minmax(340px, 1fr); gap: 36px; padding-top: 14px; }
+.gallery { top: 74px; }
+.main-img { border-radius: 26px; box-shadow: 0 24px 50px -18px rgba(16, 22, 47, .45), 0 0 0 1px rgba(16, 22, 47, .06); background: radial-gradient(circle at 50% 35%, #232b4a, #0b0f1e 75%); }
+.main-img img { transition: opacity .2s; }
+.nav { width: 46px; height: 46px; transition: transform .15s, background .15s; }
+.nav:hover { background: #fff; transform: translateY(-50%) scale(1.08); }
+.counter { backdrop-filter: blur(6px); background: rgba(16, 22, 47, .62); }
+.thumbs { gap: 10px; margin-top: 14px; }
+.thumbs button { flex-basis: 88px; height: 66px; border-radius: 12px; transition: opacity .15s, transform .15s; }
+.thumbs button:hover { opacity: 1; transform: translateY(-2px); }
+.thumbs button.active { box-shadow: 0 0 0 3px var(--card), 0 0 0 6px var(--ink); }
+
+.details h2 { font-size: clamp(22px, 2.3vw, 30px); line-height: 1.12; margin-bottom: 10px; }
+.tags { margin-bottom: 16px; }
+.tag { background: rgba(255, 255, 255, .8); }
+.tag:first-child { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* Cenovka s dierkou a šnúrkou */
+.guess { padding: 22px 24px 20px 26px; border-radius: 22px; margin-bottom: 22px; }
+.guess::before { content: ""; position: absolute; top: 16px; right: 18px; width: 16px; height: 16px; border-radius: 50%; background: var(--paper); box-shadow: inset 0 2px 3px rgba(16, 22, 47, .3); }
+.guess-label { font-size: 14px; opacity: .8; }
+.guess-value input { font-size: clamp(38px, 4.4vw, 54px); }
+.guess .btn.big { margin-top: 12px; box-shadow: 0 6px 0 -1px #000; transition: transform .1s, box-shadow .1s; }
+.guess .btn.big:active { transform: translateY(4px); box-shadow: 0 2px 0 -1px #000; }
+.result { border-radius: 22px; box-shadow: 0 18px 40px -18px rgba(16, 22, 47, .35); margin-bottom: 22px; }
+
+/* Parametre ako malé karty */
+.aspects.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 16px; }
+.aspects.cards > div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; min-width: 0; }
+.aspects.cards dt { padding: 0; border: 0; font-size: 12px; font-weight: 600; color: var(--muted); }
+.aspects.cards dd { padding: 0; border: 0; font-size: 15px; margin-top: 1px; }
+.desc { font-size: 14px; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+
+@media (max-width: 900px) {
+  .top { position: static; }
+  .gallery { top: auto; }
+  .details h2 { font-size: 24px; }
+}
+@media (max-width: 480px) {
+  .aspects.cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+}

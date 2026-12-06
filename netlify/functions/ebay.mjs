@@ -169,21 +169,40 @@ const VALUES = {
   Wohnzimmer: "Obývačka", Schlafzimmer: "Spálňa", Küche: "Kuchyňa", Badezimmer: "Kúpeľňa", Büro: "Kancelária", Flur: "Chodba",
   Kunst: "Umenie", "Deko Bilder": "Dekoratívne obrazy", Keine: "Žiadne", Unbekannt: "Neznáme", "Nicht zutreffend": "Neuvedené",
 };
+Object.assign(VALUES, {
+  Stahl: "Oceľ", Rund: "Okrúhly", Eckig: "Hranatý", Oval: "Oválny", Saphirglas: "Zafírové sklo", Mineralglas: "Minerálne sklo", Plexiglas: "Plexisklo",
+  Kautschuk: "Kaučuk", Herrenuhr: "Pánske hodinky", Damenuhr: "Dámske hodinky", Herrenuhren: "Pánske hodinky", Damenuhren: "Dámske hodinky",
+  Faltschließe: "Skladacia spona", Dornschließe: "Pracková spona", Datum: "Dátum", Schnellschaltung: "Rýchla zmena dátumu", Chronograph: "Chronograf",
+  Taucheruhr: "Potápačské hodinky", Fliegeruhr: "Pilotné hodinky", Sportuhr: "Športové hodinky", Smartwatch: "Smart hodinky", Leuchtziffern: "Svietiace číslice",
+  Stoppfunktion: "Stopky", Wochentag: "Deň v týždni", Mondphase: "Fáza mesiaca", Sekundenzeiger: "Sekundová ručička", Gangreserve: "Rezerva chodu",
+  grünes: "Zelený", dunkelgrünes: "Tmavozelený", Zeitauktion: "Zeitauktion", Mehrfarbig: "Viacfarebná", Blau: "Modrá", Hellblau: "Svetlomodrá", Dunkelblau: "Tmavomodrá",
+  Weiss: "Biela", Anthrazit: "Antracitová", Bronze: "Bronzová", Roségold: "Ružové zlato", Platin: "Platina", Stoff: "Látka", Nylon: "Nylón", Silikon: "Silikón",
+  Edelstahl: "Nehrdzavejúca oceľ", Messing: "Mosadz", Kupfer: "Meď", Eisen: "Železo", Stein: "Kameň", Marmor: "Mramor", Beton: "Betón", Pappe: "Kartón",
+  Polyester: "Polyester", Wolle: "Vlna", Seide: "Hodváb", Leinen: "Ľan", Samt: "Zamat", Rattan: "Ratan", Keramik: "Keramika",
+  Herrenuhr: "Pánske hodinky", Quarzwerk: "Quartz", "Quarz (Batterie)": "Quartz (batéria)", Solar: "Solárny", Kinetik: "Kinetický",
+});
 const UNITS = [[/\bStück\b/g, "ks"], [/\bJahre\b/g, "rokov"], [/\bJahr\b/g, "rok"], [/\bMonate\b/g, "mesiacov"]];
 
 const cache = new Map();
+async function mymemory(t, to) {
+  const email = process.env.EBAY_TRANSLATE_EMAIL ? "&de=" + encodeURIComponent(process.env.EBAY_TRANSLATE_EMAIL) : "";
+  const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(t.slice(0, 480))}&langpair=de|${to}${email}`, { signal: AbortSignal.timeout(4500) });
+  const data = await res.json();
+  const r = data?.responseData?.translatedText;
+  if (!res.ok || !r || data.responseStatus !== 200 || /MYMEMORY WARNING|QUERY LENGTH|INVALID/i.test(r)) return null;
+  return r;
+}
 async function mt(text) {
   const t = (text || "").trim();
   if (!t) return t;
   if (cache.has(t)) return cache.get(t);
   let out = t;
-  try {
-    const email = process.env.EBAY_TRANSLATE_EMAIL ? "&de=" + encodeURIComponent(process.env.EBAY_TRANSLATE_EMAIL) : "";
-    const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(t.slice(0, 480))}&langpair=de|sk${email}`, { signal: AbortSignal.timeout(4000) });
-    const data = await res.json();
-    const r = data?.responseData?.translatedText;
-    if (res.ok && r && data.responseStatus === 200 && !/MYMEMORY WARNING|QUERY LENGTH/i.test(r)) out = r;
-  } catch { /* nechá sa pôvodný text */ }
+  for (const to of ["sk", "en"]) { // najprv slovenčina, ak sa nepodarí, tak angličtina
+    try {
+      const r = await mymemory(t, to);
+      if (r && r.trim().toLowerCase() !== t.toLowerCase()) { out = r; break; }
+    } catch { /* skúsi sa ďalší jazyk */ }
+  }
   cache.set(t, out);
   return out;
 }
@@ -196,12 +215,30 @@ async function translateDesc(text) {
   if (clean.length > 450) cut = cut.slice(0, Math.max(cut.lastIndexOf(". ") + 1, 200)) || cut;
   return decode(await mt(cut));
 }
-function translateValue(v) {
-  const parts = String(v).split(/\s*,\s*/);
-  const shown = parts.slice(0, 5).map((p) => VALUES[p] ?? UNITS.reduce((x, [re, to]) => x.replace(re, to), p));
-  return shown.join(", ") + (parts.length > 5 ? "…" : "");
+const PRIORITY = ["Marke", "Modell", "Referenznummer", "Uhrwerk", "Gehäusematerial", "Gehäusegröße", "Zifferblattfarbe", "Armbandmaterial", "Herstellungsjahr",
+  "Wasserdichtigkeit", "Größe", "Material", "Farbe", "Stil", "Typ", "Ausführung", "Hersteller", "Herstellungsland und -region"];
+const NOISE = new Set(["Produktart", "Thema", "Motiv", "Zimmer", "Abteilung", "Kaufdatum", "Funktionen", "Besonderheiten", "Zubehör", "Glasboden", "Schließe", "Höhe", "Stegbreite", "Gewicht", "Kaliber", "Gehäuseform", "Armbandfarbe", "Typ"]);
+const looksTechnical = (v) => !/[A-Za-zÄÖÜäöüß]{4,}/.test(v) || /^[\w.\-/ ]{1,24}$/.test(v) && /\d/.test(v);
+async function translateAspects(aspects) {
+  const ranked = [
+    ...PRIORITY.map((n) => aspects.find((a) => a.name === n)).filter(Boolean),
+    ...aspects.filter((a) => !PRIORITY.includes(a.name) && !NOISE.has(a.name)),
+  ].filter((a, i, arr) => arr.indexOf(a) === i).slice(0, 8);
+  return Promise.all(ranked.map(async (a) => {
+    let value = translateValue(a.value);
+    const known = VALUES[a.value] || /^(Ja|Nein)$/.test(a.value);
+    if (!known && value === a.value && !looksTechnical(a.value) && a.value.length < 60 && a.name !== "Marke" && a.name !== "Modell") {
+      value = decode(await mt(a.value));
+    }
+    const name = NAMES[a.name] ?? (a.name.length < 40 ? decode(await mt(a.name)) : a.name);
+    return { name, value };
+  }));
 }
-const translateAspects = (aspects) => aspects.map((a) => ({ name: NAMES[a.name] ?? a.name, value: translateValue(a.value) }));
+function translateValue(v) {
+  const parts = String(v).split(/,\s+/);
+  const shown = parts.slice(0, 4).map((p) => VALUES[p] ?? UNITS.reduce((x, [re, to]) => x.replace(re, to), p));
+  return shown.join(", ") + (parts.length > 4 ? "…" : "");
+}
 
 async function item(id) {
   if (!/^[\w|.-]+$/.test(id || "")) {
@@ -223,7 +260,7 @@ async function item(id) {
     condition: d.condition ? (VALUES[d.condition] ?? d.condition) : null,
     brand: d.brand || null,
     shortDescription: (await translateDesc(d.shortDescription)) || null,
-    aspects: translateAspects((d.localizedAspects || []).map((a) => ({ name: a.name, value: a.value })).slice(0, 24)),
+    aspects: await translateAspects((d.localizedAspects || []).map((a) => ({ name: a.name, value: a.value })).slice(0, 24)),
     location: [loc.city, loc.postalCode, loc.country].filter(Boolean).join(", ") || null,
     images,
     url: d.itemWebUrl,
